@@ -1,0 +1,208 @@
+<resources>
+    <string name="app_name">Glass Phone</string>
+
+    <!-- Common Actions -->
+    <string name="action_edit">Editează</string>
+    <string name="action_done">Gata</string>
+    <string name="action_cancel">ANULEAZĂ</string>
+    <string name="action_back">Înapoi</string>
+    <string name="action_reset">Resetează</string>
+    <string name="action_filter">Filtru</string>
+    <string name="action_settings">Setări</string>
+    <string name="action_add">Adaugă</string>
+    <string name="action_call">APELEAZĂ</string>
+    <string name="action_delete">Șterge</string>
+
+    <!-- Call Confirmation Dialog -->
+    <string name="confirm_call_message">Vrei să apelezi această persoană?</string>
+    <string name="confirm_call_countdown_label">Se anulează automat în %1$ds</string>
+
+    <!-- Call Confirmation Settings -->
+    <string name="confirm_settings_title">Confirmare apel</string>
+    <string name="confirm_settings_section_behavior">COMPORTAMENT</string>
+    <string name="confirm_settings_section_display">AFIȘARE ȘI FEEDBACK</string>
+    <string name="confirm_settings_section_appearance">ASPECT FERESTRĂ</string>
+    <string name="confirm_settings_enable">Confirmă înainte de apelare</string>
+    <string name="confirm_settings_emergency_note">Numerele de urgență apelează imediat, fără confirmare.</string>
+    <string name="confirm_settings_enable_countdown">Activează numărătoarea inversă</string>
+    <string name="confirm_settings_countdown_note">Când timpul expiră, apelul se anulează automat. Nu inițiază niciodată apelul.</string>
+    <string name="confirm_settings_countdown_duration">Durată numărătoare inversă</string>
+    <string name="confirm_settings_show_photo">Afișează poza contactului</string>
+    <string name="confirm_settings_show_number">Afișează numărul de telefon</string>
+    <string name="confirm_settings_vibration">Vibrație la confirmare</string>
+    <string name="confirm_settings_sound">Sunet la confirmare</string>
+    <string name="confirm_settings_transparency">Transparență fereastră</string>
+    <string name="confirm_settings_blur">Intensitate blur</string>
+    <string name="confirm_settings_corner_radius">Raza colțurilor</string>
+    <string name="confirm_settings_animation_speed">Viteza animației</string>
+    <string name="confirm_settings_accent_color">Culoare de accent</string>
+    <string name="confirm_settings_reset_appearance">Resetează aspectul confirmării</string>
+    <string name="confirm_settings_reset_done">Aspectul confirmării a fost resetat.</string>
+
+    <!-- Real Call States & Controls -->
+    <string name="call_status_calling">Se apelează…</string>
+    <string name="call_status_connecting">Se conectează…</string>
+    <string name="call_status_ringing">Sună…</string>
+    <string name="call_status_connected">Conectat</string>
+    <string name="call_status_on_hold">În așteptare</string>
+    <string name="call_status_ending">Se încheie…</string>
+    <string name="call_status_ended">Apel încheiat</string>
+    <string name="call_status_incoming">Apel primit</string>
+    <string name="call_preview_label">Previzualizare</string>
+    <string name="call_unknown_caller">Apelant necunoscut</string>
+    <string name="call_speaker">Difuzor</string>
+    <string name="call_video">Video</string>
+    <string name="call_video_unavailable">Apelul video nu este disponibil pentru acest apel vocal.</string>
+    <string name="call_mute">Mut</string>
+    <string name="call_more">Mai mult</string>
+    <string name="call_end">Închide</string>
+    <string name="call_keypad">Tastatură</string>
+    <string name="call_action_accept">Răspunde</string>
+    <string name="call_action_decline">Respinge</string>
+    <string name="call_slide_to_answer">glisează pentru a răspunde</string>
+
+    <!-- Errors & Status Feedback -->
+    <string name="error_invalid_number">Introdu un număr de telefon valid.</string>
+    <string name="error_no_telephony">Acest dispozitiv nu acceptă apeluri telefonice mobile.</string>
+    <string name="error_airplane_mode">Dezactivează modul Avion pentru a apela.</string>
+    <string name="error_missing_call_permission">Permite accesul la Telefon pentru apelare directă.</string>
+    <string name="error_call_failed">Apelul a eșuat: %1$s</string>
+    <string name="info_opened_system_dialer">S-a deschis aplicația Telefon a sistemului.</string>
+
+    <!-- Default Dialer Onboarding -->
+    <string name="onboarding_title">Configurare Telefon</string>
+    <string name="onboarding_subtitle">Alege permisiunile pentru Glass Phone. Apelurile funcționează prin dialerul sistemului chiar și fără rolul implicit.</string>
+    <string name="onboarding_section_roles">ROL ȘI PERMISIUNI</string>
+    <string name="onboarding_role_title">Aplicație telefon implicită</string>
+    <string name="onboarding_role_desc">Necesară pentru ecranele proprii de apel primit și activ.</string>
+    <string name="onboarding_call_perm_title">Inițiere apeluri</string>
+    <string name="onboarding_call_perm_desc">Permite apelarea directă după confirmare.</string>
+    <string name="onboarding_contacts_title">Contacte</string>
+    <string name="onboarding_contacts_desc">Afișează numele și poza contactului la confirmare și în apel.</string>
+    <string name="onboarding_call_log_title">Istoric apeluri</string>
+    <string name="onboarding_call_log_desc">Afișează apelurile recente primite, efectuate și pierdute.</string>
+    <string name="onboarding_notifications_title">Notificări apeluri</string>
+    <string name="onboarding_notifications_desc">Afișează alerte cu butoanele Răspunde și Respinge.</string>
+    <string name="onboarding_mic_title">Microfon</string>
+    <string name="onboarding_mic_desc">Folosit doar când apeși explicit intrarea vocală sau înregistrarea.</string>
+    <string name="onboarding_action_set_default">Setează implicit</string>
+    <string name="onboarding_action_allow">Permite</string>
+    <string name="onboarding_status_active">Activ</string>
+    <string name="onboarding_fallback_note">Fără rolul implicit, Glass Phone deschide dialerul sistemului cu numărul confirmat deja completat.</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_calls">Apeluri primite</string>
+    <string name="notification_channel_calls_desc">Alerte cu prioritate ridicată pentru apeluri telefonice reale.</string>
+
+    <!-- Additional Localized Call States, Routes, Options & Settings -->
+    <string name="call_status_busy">Ocupat</string>
+    <string name="call_status_rejected">Apel respins</string>
+    <string name="call_status_failed">Apel eșuat</string>
+    <string name="call_status_disconnected">Deconectat</string>
+    <string name="error_no_sim">Nu a fost detectată o cartelă SIM activă.</string>
+    <string name="call_speaker_on">Difuzor PORNIT</string>
+    <string name="call_speaker_off">Difuzor OPRIT</string>
+    <string name="call_muted">Microfon oprit</string>
+    <string name="call_unmuted">Microfon activat</string>
+    <string name="call_route_bluetooth">Bluetooth</string>
+    <string name="call_route_headset">Căști</string>
+    <string name="call_route_earpiece">Receptor</string>
+    <string name="call_option_hold">Pune în așteptare</string>
+    <string name="call_option_resume">Reia apelul</string>
+    <string name="call_option_details">Detalii apel</string>
+    <string name="call_option_recording">Înregistrare apel</string>
+    <string name="call_option_stop_recording">Oprește înregistrarea</string>
+    <string name="call_option_live_translation">Traducere live</string>
+    <string name="call_option_hold_assist">Asistență așteptare</string>
+    <string name="call_option_stop_hold_assist">Oprește asistența</string>
+    <string name="call_option_screen_sharing">Partajare ecran</string>
+    <string name="call_option_stop_screen_sharing">Oprește partajarea</string>
+    <string name="settings_on">Activat</string>
+    <string name="settings_off">Oprit</string>
+    <string name="settings_call_confirmation">Confirmare apel</string>
+    <string name="settings_permissions_setup">Permisiuni și rol implicit</string>
+
+    <!-- Sound & Audio Settings Entries -->
+    <string name="settings_section_audio">SUNETE ȘI AUDIO</string>
+    <string name="settings_sound_haptics">Sunete și vibrații</string>
+    <string name="settings_touch_effects">Efecte la atingere</string>
+    <string name="settings_audio_status">Stare audio și depanare</string>
+    <string name="settings_yes">Da</string>
+    <string name="settings_no">Nu</string>
+
+    <!-- Live Telecom Audio Feedback & Diagnostics -->
+    <string name="audio_switching">Se schimbă ruta audio…</string>
+    <string name="audio_speaker_unavailable">Difuzorul nu este disponibil în acest apel.</string>
+    <string name="audio_service_unavailable">Serviciul audio de apel nu este conectat acum.</string>
+    <string name="audio_status_title">Stare audio</string>
+    <string name="audio_section_live">STARE AUDIO LIVE</string>
+    <string name="audio_default_dialer">Aplicație telefon implicită</string>
+    <string name="audio_service_status">Serviciu Telecom</string>
+    <string name="audio_connected">Conectat</string>
+    <string name="audio_idle">Inactiv</string>
+    <string name="audio_current_route">Ruta audio curentă</string>
+    <string name="audio_speaker_available">Difuzor disponibil</string>
+    <string name="audio_bluetooth_available">Bluetooth conectat</string>
+    <string name="audio_headset_available">Căști cu fir conectate</string>
+    <string name="audio_mute_state">Stare microfon</string>
+    <string name="audio_section_tips">SFATURI DE DEPANARE</string>
+    <string name="audio_tip_1">Setează Glass Phone ca aplicație telefon implicită pentru ca Difuzor și Microfon oprit să controleze direct apelurile reale.</string>
+    <string name="audio_tip_2">Când oprești difuzorul și ai căști Bluetooth sau cu fir conectate, sunetul revine la căști.</string>
+    <string name="audio_tip_3">Înregistrarea apelurilor este dezactivată pentru confidențialitate și pentru a evita conflictele cu microfonul.</string>
+
+    <!-- Sound & Haptics Settings -->
+    <string name="sound_settings_title">Sunete și vibrații</string>
+    <string name="sound_section_general">GENERAL</string>
+    <string name="sound_master_toggle">Activează sunetele interfeței</string>
+    <string name="sound_master_desc">Sunete discrete separate de apelurile vocale</string>
+    <string name="sound_haptics_toggle">Feedback haptic</string>
+    <string name="sound_section_theme">TEMĂ SONORĂ</string>
+    <string name="sound_theme_default">Implicit</string>
+    <string name="sound_theme_soft_click">Clic fin</string>
+    <string name="sound_theme_glass_tap">Atingere sticlă</string>
+    <string name="sound_theme_digital">Digital</string>
+    <string name="sound_theme_bubble">Bulă</string>
+    <string name="sound_theme_minimal">Minimal</string>
+    <string name="sound_theme_silent">Silențios</string>
+    <string name="sound_preview_button">Previzualizare sunet</string>
+    <string name="sound_section_categories">CATEGORII DE SUNETE</string>
+    <string name="sound_keypad_toggle">Sunet tastatură</string>
+    <string name="sound_buttons_toggle">Sunet butoane</string>
+    <string name="sound_screen_touch_toggle">Sunet la atingere</string>
+    <string name="sound_navigation_toggle">Sunet navigare</string>
+    <string name="sound_incall_toggle">Sunete controale apel</string>
+    <string name="sound_incall_note">Tonurile locale ale tastaturii sunt oprite în apeluri active pentru a nu dubla semnalul DTMF.</string>
+    <string name="sound_section_volume">VOLUM</string>
+    <string name="sound_volume_master">Volum sunete</string>
+    <string name="sound_volume_keypad">Volum tastatură</string>
+    <string name="sound_volume_incall">Volum controale apel</string>
+    <string name="sound_section_custom">SUNETE PERSONALIZATE</string>
+    <string name="sound_custom_keypad">Sunet tastatură personalizat</string>
+    <string name="sound_custom_buttons">Sunet butoane personalizat</string>
+    <string name="sound_custom_choose">Alege un fișier audio</string>
+    <string name="sound_custom_label">Sunet personalizat</string>
+    <string name="sound_custom_saved">Sunet personalizat salvat: %1$s</string>
+    <string name="sound_custom_invalid">Fișierul audio nu a putut fi deschis. Se folosește tema implicită.</string>
+    <string name="sound_custom_remove">Elimină sunetul personalizat</string>
+    <string name="sound_reset_all">Resetează setările audio</string>
+
+    <!-- Touch Effects Settings -->
+    <string name="touch_settings_title">Efecte la atingere</string>
+    <string name="touch_preview_label">Atinge pentru previzualizare circulară</string>
+    <string name="touch_section_style">STIL EFECT</string>
+    <string name="touch_enable_toggle">Activează efectele la atingere</string>
+    <string name="touch_haptics_toggle">Feedback haptic</string>
+    <string name="touch_style_circular_ripple">Undă circulară</string>
+    <string name="touch_style_liquid_glass">Sticlă lichidă</string>
+    <string name="touch_style_elastic">Apăsare elastică</string>
+    <string name="touch_style_minimal">Estompare minimă</string>
+    <string name="touch_style_none">Fără animație</string>
+    <string name="touch_section_color">CULOARE UNDĂ</string>
+    <string name="touch_section_tuning">REGLARE FINĂ</string>
+    <string name="touch_opacity">Opacitate undă</string>
+    <string name="touch_size">Dimensiune undă</string>
+    <string name="touch_duration">Durată animație</string>
+    <string name="touch_press_scale">Scalare apăsare</string>
+    <string name="touch_highlight">Intensitate evidențiere</string>
+    <string name="touch_reset_all">Resetează efectele la atingere</string>
+</resources>

@@ -1,0 +1,208 @@
+<resources>
+    <string name="app_name">Glass Phone</string>
+
+    <!-- Common Actions -->
+    <string name="action_edit">Изменить</string>
+    <string name="action_done">Готово</string>
+    <string name="action_cancel">ОТМЕНА</string>
+    <string name="action_back">Назад</string>
+    <string name="action_reset">Сбросить</string>
+    <string name="action_filter">Фильтр</string>
+    <string name="action_settings">Настройки</string>
+    <string name="action_add">Добавить</string>
+    <string name="action_call">ПОЗВОНИТЬ</string>
+    <string name="action_delete">Удалить</string>
+
+    <!-- Call Confirmation Dialog -->
+    <string name="confirm_call_message">Вы хотите позвонить этому человеку?</string>
+    <string name="confirm_call_countdown_label">Автоотмена через %1$ds</string>
+
+    <!-- Call Confirmation Settings -->
+    <string name="confirm_settings_title">Подтверждение вызова</string>
+    <string name="confirm_settings_section_behavior">ПОВЕДЕНИЕ</string>
+    <string name="confirm_settings_section_display">ОТОБРАЖЕНИЕ И ОТКЛИК</string>
+    <string name="confirm_settings_section_appearance">ВНЕШНИЙ ВИД ОКНА</string>
+    <string name="confirm_settings_enable">Подтверждать перед вызовом</string>
+    <string name="confirm_settings_emergency_note">Экстренные номера набираются сразу без подтверждения.</string>
+    <string name="confirm_settings_enable_countdown">Таймер автоотмены</string>
+    <string name="confirm_settings_countdown_note">По истечении времени вызов отменяется. Автоматический звонок никогда не выполняется.</string>
+    <string name="confirm_settings_countdown_duration">Длительность таймера</string>
+    <string name="confirm_settings_show_photo">Показывать фото контакта</string>
+    <string name="confirm_settings_show_number">Показывать номер телефона</string>
+    <string name="confirm_settings_vibration">Вибрация при подтверждении</string>
+    <string name="confirm_settings_sound">Звук при подтверждении</string>
+    <string name="confirm_settings_transparency">Прозрачность окна</string>
+    <string name="confirm_settings_blur">Сила размытия</string>
+    <string name="confirm_settings_corner_radius">Скругление углов</string>
+    <string name="confirm_settings_animation_speed">Скорость анимации</string>
+    <string name="confirm_settings_accent_color">Цвет акцента</string>
+    <string name="confirm_settings_reset_appearance">Сбросить оформление окна</string>
+    <string name="confirm_settings_reset_done">Оформление окна сброшено.</string>
+
+    <!-- Real Call States & Controls -->
+    <string name="call_status_calling">Вызов…</string>
+    <string name="call_status_connecting">Соединение…</string>
+    <string name="call_status_ringing">Гудки…</string>
+    <string name="call_status_connected">На связи</string>
+    <string name="call_status_on_hold">На удержании</string>
+    <string name="call_status_ending">Завершение…</string>
+    <string name="call_status_ended">Вызов завершён</string>
+    <string name="call_status_incoming">Входящий вызов</string>
+    <string name="call_preview_label">Просмотр</string>
+    <string name="call_unknown_caller">Неизвестный номер</string>
+    <string name="call_speaker">Динамик</string>
+    <string name="call_video">Видео</string>
+    <string name="call_video_unavailable">Видеовызов недоступен для этого голосового звонка.</string>
+    <string name="call_mute">Микрофон</string>
+    <string name="call_more">Ещё</string>
+    <string name="call_end">Сбросить</string>
+    <string name="call_keypad">Клавиши</string>
+    <string name="call_action_accept">Ответить</string>
+    <string name="call_action_decline">Отклонить</string>
+    <string name="call_slide_to_answer">проведите для ответа</string>
+
+    <!-- Errors & Status Feedback -->
+    <string name="error_invalid_number">Введите корректный номер телефона.</string>
+    <string name="error_no_telephony">Устройство не поддерживает мобильную голосовую связь.</string>
+    <string name="error_airplane_mode">Отключите авиарежим для совершения вызова.</string>
+    <string name="error_missing_call_permission">Разрешите доступ к телефону для прямого вызова.</string>
+    <string name="error_call_failed">Ошибка вызова: %1$s</string>
+    <string name="info_opened_system_dialer">Открыта системная звонилка.</string>
+
+    <!-- Default Dialer Onboarding -->
+    <string name="onboarding_title">Настройка телефона</string>
+    <string name="onboarding_subtitle">Выберите разрешения для Glass Phone. Вызовы работают и через системный телефон без роли по умолчанию.</string>
+    <string name="onboarding_section_roles">РОЛЬ И РАЗРЕШЕНИЯ</string>
+    <string name="onboarding_role_title">Приложение телефона по умолчанию</string>
+    <string name="onboarding_role_desc">Нужно для показа экранов входящего и активного вызова.</string>
+    <string name="onboarding_call_perm_title">Телефонные вызовы</string>
+    <string name="onboarding_call_perm_desc">Позволяет совершать подтверждённые звонки напрямую.</string>
+    <string name="onboarding_contacts_title">Контакты</string>
+    <string name="onboarding_contacts_desc">Показывает имя и фото контакта при подтверждении и во время вызова.</string>
+    <string name="onboarding_call_log_title">История вызовов</string>
+    <string name="onboarding_call_log_desc">Отображает недавние входящие, исходящие и пропущенные звонки.</string>
+    <string name="onboarding_notifications_title">Уведомления вызовов</string>
+    <string name="onboarding_notifications_desc">Показывает уведомления с кнопками Ответить и Отклонить.</string>
+    <string name="onboarding_mic_title">Микрофон</string>
+    <string name="onboarding_mic_desc">Используется только при явном нажатии голосового ввода или записи.</string>
+    <string name="onboarding_action_set_default">По умолчанию</string>
+    <string name="onboarding_action_allow">Разрешить</string>
+    <string name="onboarding_status_active">Активно</string>
+    <string name="onboarding_fallback_note">Без роли по умолчанию Glass Phone открывает системный телефон с уже введённым номером.</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_calls">Входящие вызовы</string>
+    <string name="notification_channel_calls_desc">Уведомления с высоким приоритетом для реальных входящих вызовов.</string>
+
+    <!-- Additional Localized Call States, Routes, Options & Settings -->
+    <string name="call_status_busy">Занято</string>
+    <string name="call_status_rejected">Вызов отклонён</string>
+    <string name="call_status_failed">Ошибка вызова</string>
+    <string name="call_status_disconnected">Отключено</string>
+    <string name="error_no_sim">Активная SIM-карта не обнаружена.</string>
+    <string name="call_speaker_on">Громкая связь ВКЛ</string>
+    <string name="call_speaker_off">Громкая связь ВЫКЛ</string>
+    <string name="call_muted">Микрофон выключен</string>
+    <string name="call_unmuted">Микрофон включён</string>
+    <string name="call_route_bluetooth">Bluetooth</string>
+    <string name="call_route_headset">Гарнитура</string>
+    <string name="call_route_earpiece">Динамик телефона</string>
+    <string name="call_option_hold">Удержать вызов</string>
+    <string name="call_option_resume">Возобновить вызов</string>
+    <string name="call_option_details">Детали вызова</string>
+    <string name="call_option_recording">Запись вызова</string>
+    <string name="call_option_stop_recording">Остановить запись</string>
+    <string name="call_option_live_translation">Живой перевод</string>
+    <string name="call_option_hold_assist">Помощь ожидания</string>
+    <string name="call_option_stop_hold_assist">Остановить помощь</string>
+    <string name="call_option_screen_sharing">Показ экрана</string>
+    <string name="call_option_stop_screen_sharing">Остановить показ</string>
+    <string name="settings_on">Вкл</string>
+    <string name="settings_off">Выкл</string>
+    <string name="settings_call_confirmation">Подтверждение вызова</string>
+    <string name="settings_permissions_setup">Разрешения и роль</string>
+
+    <!-- Sound & Audio Settings Entries -->
+    <string name="settings_section_audio">ЗВУК И АУДИО</string>
+    <string name="settings_sound_haptics">Звуки и вибрация</string>
+    <string name="settings_touch_effects">Эффекты касания</string>
+    <string name="settings_audio_status">Состояние аудио</string>
+    <string name="settings_yes">Да</string>
+    <string name="settings_no">Нет</string>
+
+    <!-- Live Telecom Audio Feedback & Diagnostics -->
+    <string name="audio_switching">Переключение аудио…</string>
+    <string name="audio_speaker_unavailable">Громкая связь недоступна для этого вызова.</string>
+    <string name="audio_service_unavailable">Сервис аудио вызова сейчас не подключён.</string>
+    <string name="audio_status_title">Состояние аудио</string>
+    <string name="audio_section_live">ТЕКУЩЕЕ СОСТОЯНИЕ</string>
+    <string name="audio_default_dialer">Телефон по умолчанию</string>
+    <string name="audio_service_status">Сервис Telecom</string>
+    <string name="audio_connected">Подключено</string>
+    <string name="audio_idle">Ожидание</string>
+    <string name="audio_current_route">Текущий маршрут</string>
+    <string name="audio_speaker_available">Динамик доступен</string>
+    <string name="audio_bluetooth_available">Bluetooth подключён</string>
+    <string name="audio_headset_available">Гарнитура подключена</string>
+    <string name="audio_mute_state">Состояние микрофона</string>
+    <string name="audio_section_tips">СОВЕТЫ ПО НАСТРОЙКЕ</string>
+    <string name="audio_tip_1">Установите Glass Phone как телефон по умолчанию, чтобы динамик и микрофон управляли реальными вызовами.</string>
+    <string name="audio_tip_2">При выключении громкой связи с подключённой гарнитурой звук возвращается на гарнитуру.</string>
+    <string name="audio_tip_3">Запись вызовов отключена для защиты приватности и стабильной работы микрофона.</string>
+
+    <!-- Sound & Haptics Settings -->
+    <string name="sound_settings_title">Звуки и вибрация</string>
+    <string name="sound_section_general">ОСНОВНЫЕ</string>
+    <string name="sound_master_toggle">Звуки интерфейса</string>
+    <string name="sound_master_desc">Мягкие отклики отдельно от голосовых вызовов</string>
+    <string name="sound_haptics_toggle">Виброотклик</string>
+    <string name="sound_section_theme">ЗВУКОВАЯ ТЕМА</string>
+    <string name="sound_theme_default">По умолчанию</string>
+    <string name="sound_theme_soft_click">Мягкий клик</string>
+    <string name="sound_theme_glass_tap">Стекло</string>
+    <string name="sound_theme_digital">Цифровой</string>
+    <string name="sound_theme_bubble">Пузырь</string>
+    <string name="sound_theme_minimal">Минимальный</string>
+    <string name="sound_theme_silent">Без звука</string>
+    <string name="sound_preview_button">Прослушать звук</string>
+    <string name="sound_section_categories">КАТЕГОРИИ ЗВУКОВ</string>
+    <string name="sound_keypad_toggle">Звук клавиатуры</string>
+    <string name="sound_buttons_toggle">Звук кнопок</string>
+    <string name="sound_screen_touch_toggle">Звук касания</string>
+    <string name="sound_navigation_toggle">Звук навигации</string>
+    <string name="sound_incall_toggle">Звуки в вызове</string>
+    <string name="sound_incall_note">Локальные звуки клавиш отключаются во время вызова, чтобы не дублировать DTMF.</string>
+    <string name="sound_section_volume">ГРОМКОСТЬ</string>
+    <string name="sound_volume_master">Громкость звуков</string>
+    <string name="sound_volume_keypad">Громкость клавиш</string>
+    <string name="sound_volume_incall">Громкость в вызове</string>
+    <string name="sound_section_custom">СВОИ ЗВУКИ</string>
+    <string name="sound_custom_keypad">Свой звук клавиатуры</string>
+    <string name="sound_custom_buttons">Свой звук кнопок</string>
+    <string name="sound_custom_choose">Выбрать аудиофайл</string>
+    <string name="sound_custom_label">Свой звук</string>
+    <string name="sound_custom_saved">Сохранён звук: %1$s</string>
+    <string name="sound_custom_invalid">Не удалось открыть файл. Используется встроенная тема.</string>
+    <string name="sound_custom_remove">Удалить свой звук</string>
+    <string name="sound_reset_all">Сбросить настройки звука</string>
+
+    <!-- Touch Effects Settings -->
+    <string name="touch_settings_title">Эффекты касания</string>
+    <string name="touch_preview_label">Нажмите для проверки круглой волны</string>
+    <string name="touch_section_style">СТИЛЬ ЭФФЕКТА</string>
+    <string name="touch_enable_toggle">Включить эффекты касания</string>
+    <string name="touch_haptics_toggle">Виброотклик</string>
+    <string name="touch_style_circular_ripple">Круглая волна</string>
+    <string name="touch_style_liquid_glass">Жидкое стекло</string>
+    <string name="touch_style_elastic">Упругое нажатие</string>
+    <string name="touch_style_minimal">Мягкое затухание</string>
+    <string name="touch_style_none">Без анимации</string>
+    <string name="touch_section_color">ЦВЕТ ВОЛНЫ</string>
+    <string name="touch_section_tuning">НАСТРОЙКА</string>
+    <string name="touch_opacity">Прозрачность волны</string>
+    <string name="touch_size">Размер волны</string>
+    <string name="touch_duration">Длительность анимации</string>
+    <string name="touch_press_scale">Масштаб нажатия</string>
+    <string name="touch_highlight">Яркость подсветки</string>
+    <string name="touch_reset_all">Сбросить эффекты касания</string>
+</resources>

@@ -1,0 +1,3116 @@
+You are an elite Android software architect, senior Kotlin developer, Jetpack Compose expert, professional UI/UX engineer, graphics programmer, Android telecommunications specialist, and visual reverse-engineering designer.
+
+Your assignment is to create a complete, beautiful, highly polished Android phone/dialer application inspired by the TEN attached screenshots.
+
+PROJECT TYPE:
+Native Android application.
+
+PRIMARY LANGUAGE:
+Kotlin.
+
+IDE:
+Android Studio.
+
+UI FRAMEWORK:
+Jetpack Compose.
+
+DESIGN DIRECTION:
+Premium iOS-inspired Liquid Glass telephone application with Light Mode, AMOLED Dark Mode, Classic Layout, Unified Layout, a customizable Glass Lab, animated translucent surfaces, advanced phone settings, and beautifully designed call screens.
+
+This must be an actual Android application project, not just a screenshot, not a static image, not a mockup, not a website pretending to be an Android application, and not a collection of disconnected UI components.
+
+The attached screenshots are the MAIN VISUAL REFERENCES.
+
+============================================================
+01. MOST IMPORTANT INSTRUCTION
+============================================================
+
+I am attaching exactly TEN screenshots.
+
+Analyze every screenshot carefully.
+
+Do not ignore any screenshot.
+Do not merge different screens into one incorrect layout.
+Do not use only the first image.
+Do not create a generic Android Material Design dialer.
+Do not use the standard Material 3 appearance for the final visible components.
+Do not replace the Liquid Glass visual language with ordinary flat cards.
+Do not create a colorful gaming interface.
+Do not create an unrelated Samsung One UI interface.
+Do not randomly add advertisements.
+Do not add a subscription screen.
+Do not add unnecessary onboarding.
+Do not add unnecessary branding.
+Do not add unnecessary animations.
+Do not remove important features visible in the screenshots.
+
+The application must visually reproduce the attached reference screens as accurately as reasonably possible while remaining a coherent, functional Android application.
+
+The screenshots contain two different themes, multiple navigation layouts, multiple settings states, different dialogs, and an active call interface.
+
+Understand the relationship between them.
+
+============================================================
+02. APPLICATION IDENTITY
+============================================================
+
+Working application name:
+
+Glass Phone
+
+Suggested package name:
+
+com.zyrokrev.glassphone
+
+The application name can be changed later without rewriting the architecture.
+
+The application is a premium-looking Android dialer with an iOS-inspired design language.
+
+Core design characteristics:
+
+- Minimalistic.
+- Elegant.
+- Smooth.
+- Refined.
+- Premium.
+- Clean.
+- Glass-like.
+- Modern.
+- Rounded.
+- Soft.
+- Translucent.
+- Responsive.
+- Visually balanced.
+- Highly consistent.
+
+The design must resemble the attached screenshots rather than a generic concept of iOS.
+
+The screenshots are more important than your default design preferences.
+
+============================================================
+03. SCREENSHOT-BY-SCREENSHOT ANALYSIS
+============================================================
+
+There are TEN screenshots.
+
+Treat them as numbered references in their attachment order.
+
+------------------------------------------------------------
+REFERENCE 01 — GLASS LAB DARK MODE
+------------------------------------------------------------
+
+This screenshot shows the Glass Lab screen in dark mode.
+
+Observed visual elements:
+
+- Pure black AMOLED background.
+- White status-bar content.
+- Centered title: Glass Lab.
+- Large white back arrow on the upper-left side.
+- Blue reset/undo icon on the upper-right side.
+- A large rounded rectangular preview panel.
+- Preview panel with deep blue, cyan-blue, indigo, and purple gradient.
+- Smooth color blending.
+- A small translucent capsule near the upper-left of the preview.
+- Capsule text: Balanced Glass.
+- A decorative sparkle icon near the upper-right.
+- A large translucent segmented navigation preview near the bottom of the gradient panel.
+- Three preview tabs:
+  Calls
+  Contacts
+  Keypad
+- Calls is selected.
+- Selected tab has a lighter frosted capsule.
+- White text.
+- Fine translucent outline around the segmented preview.
+- Large rounded corners.
+- PRESET section label.
+- Dark rounded grouped settings card.
+- Five selectable presets:
+  Balanced Glass
+  Crystal
+  Frosted
+  Classic
+  Bold
+- Blue circular selection indicator with checkmark.
+- Thin separators between preset rows.
+- Gray descriptive subtitles.
+- OPTICS section.
+- Frost slider.
+- Blur Sigma slider.
+- The screen continues vertically and is scrollable.
+
+Exact visible preset descriptions:
+
+Balanced Glass:
+Default · soft frost, balanced iOS 27 clarity
+
+Crystal:
+Razor-clear lens with vivid dispersion
+
+Frosted:
+Maximum legibility with dense frost
+
+Classic:
+Light frost, crisp rim, minimal tint
+
+Bold:
+Wide lens, rich saturation, deep tint
+
+The wording iOS 27 is text visible in the reference. Do not treat it as a verified operating-system release requirement. It can remain as reference-inspired UI wording or be replaced with neutral wording if necessary.
+
+The preview must update in real time when the user changes glass parameters.
+
+------------------------------------------------------------
+REFERENCE 02 — PHONE SETTINGS DARK MODE
+------------------------------------------------------------
+
+This screenshot shows Phone Settings in AMOLED dark mode.
+
+Observed characteristics:
+
+- Black background.
+- Centered white Phone Settings title.
+- Back arrow on the left.
+- Gray uppercase section labels.
+- Nearly black grouped settings cards.
+- Large rounded corners.
+- White primary text.
+- Gray secondary values.
+- Green active status.
+- Gray chevron icons.
+- Thin separators inside groups.
+- iOS-inspired switches.
+- Generous vertical spacing between groups.
+
+Visible settings:
+
+DEFAULT DIALER
+
+Default Phone App — Active
+Appearance — DARK
+
+INTERFACE
+
+Layout Mode — Unified
+Incoming Calls — Banner
+
+CALLS & SCREENING
+
+Announce Calls — Never
+Screen Unknown Callers — Never
+
+CALL FILTERING
+
+Unknown Callers — OFF
+Spam — ON
+
+BLOCKING & REPLIES
+
+Call Blocking & Identification — 0
+Respond with Text
+
+Additional settings may continue below the visible portion.
+
+Implement the visible sections first.
+
+The dark appearance should use a real black background rather than dark blue.
+
+Suggested approximate colors:
+
+Background: #000000
+Grouped card: #0B0B0D
+Primary text: #FFFFFF
+Secondary text: #8E8E93
+Separator: #29292C
+Active green: #32C85A
+Accent blue: #1687E8
+
+These are initial estimates. Compare them against the reference and refine.
+
+------------------------------------------------------------
+REFERENCE 03 — CLASSIC MODE FILTER AND LAYOUT MENU
+------------------------------------------------------------
+
+This screenshot shows the light-theme phone interface with a floating menu opened over the call history.
+
+Background:
+
+- Very light gray/lavender surface.
+- Call history behind the popup.
+- Circular contact avatars.
+- Blue circular call buttons on the right.
+- Date labels.
+- Thin row separators.
+- Floating bottom navigation.
+- Separate circular search button.
+- Status bar.
+
+Foreground popup:
+
+- Large rounded rectangle.
+- Positioned near the upper-center.
+- Translucent white glass appearance.
+- Subtle shadows.
+- Soft blurred background appearance.
+- Fine light outline.
+- Rounded corners.
+- Two layout previews at the top.
+
+Layout option 1:
+
+Classic
+
+- Small phone-shaped illustration.
+- Blue outline when selected.
+- Blue miniature content lines.
+- Blue circular check indicator.
+
+Layout option 2:
+
+Unified
+
+- Small phone-shaped illustration.
+- Neutral gray outline.
+- Three miniature top elements.
+- Gray content lines.
+- Unselected circular indicator.
+
+Below the layout selector:
+
+Calls
+Missed
+Voicemail
+Unknown Callers (28)
+Spam
+Manage Filtering
+
+Each row should have an appropriate icon.
+
+The selected Calls row is blue and contains a checkmark.
+
+The Manage Filtering row has a chevron.
+
+The popup must be a real interactive component.
+
+Users can:
+
+- Switch between Classic and Unified layouts.
+- Select call filters.
+- View selected filter.
+- Open Manage Filtering.
+- Close the menu by tapping outside or pressing Back.
+
+The background must remain visible underneath the popup.
+
+------------------------------------------------------------
+REFERENCE 04 — ACTIVE CALL AND CALL OPTIONS
+------------------------------------------------------------
+
+This screenshot shows a call screen with an open Call Options dialog.
+
+Visual style:
+
+- Dark navy-blue to teal background.
+- Subtle smooth gradient.
+- Light status bar icons.
+- Small translucent Record button near the upper-left.
+- Centered call status text: calling...
+- Centered caller identity area.
+- Large glass dialog in the center.
+- Pale translucent blue-gray glass surface.
+- Very large rounded corners.
+- Thin highlight around the dialog.
+- Dark text inside the dialog.
+- Seven vertically stacked pill-shaped actions.
+
+Dialog title:
+
+Call Options
+
+Actions:
+
+1. Hold Call
+2. Call Details
+3. Call Recording
+4. Live Translation
+5. Hold Assist
+6. Screen Sharing
+7. Cancel
+
+Each option should have a relevant monochrome icon except where the reference does not require one.
+
+The pill buttons have:
+
+- Large horizontal width.
+- Fully rounded ends.
+- Soft gray translucent fill.
+- Consistent vertical spacing.
+- Centered icon and text.
+- Large touch target.
+
+At the bottom of the call screen:
+
+- More circular button.
+- Red End Call circular button.
+- Keypad circular button.
+- Labels below the buttons.
+- White or light gray icons.
+- Subtle translucent borders.
+- System navigation bar.
+
+The End Call button must remain visually prominent.
+
+The Call Options dialog must open from More and close from Cancel or Back.
+
+For features that are unavailable through Android public APIs, implement clearly identified demonstration states instead of falsely claiming that recording, translation, or screen sharing is active.
+
+------------------------------------------------------------
+REFERENCE 05 — GLASS LAB LIGHT MODE
+------------------------------------------------------------
+
+This screenshot shows the lower portion of Glass Lab in Light Mode.
+
+Important visual elements:
+
+- Light gray/lavender background.
+- Centered Glass Lab title.
+- Black back arrow.
+- Blue reset icon.
+- White glass-like grouped cards.
+- Soft shadows.
+- Thin separators.
+- Colored sliders.
+- White pill-shaped slider thumbs.
+- Rounded segmented controls.
+- Green toggle.
+- Blue copy/import icons.
+- Red reset action.
+
+Visible controls:
+
+Refractive Index — 1.24
+
+Lens Light — 0.35
+
+COLOR & QUALITY
+
+Dynamic Tint
+Adapts glass tint automatically to light/dark
+
+Render Quality:
+Minimal
+Standard
+Premium
+
+Rim Glow:
+Off
+Subtle
+Vivid
+
+SHARE & RESET
+
+Copy Optics JSON
+
+Import JSON from Clipboard
+
+Reset to Balanced Glass
+
+The Glass Lab screen must be one continuous vertically scrollable screen.
+
+Reference 01 shows its upper portion in Dark Mode.
+
+Reference 05 shows its lower portion in Light Mode.
+
+These are not two separate unrelated Glass Lab screens.
+
+They are two portions and theme states of the same settings screen.
+
+------------------------------------------------------------
+REFERENCE 06 — UNIFIED CALLS SCREEN
+------------------------------------------------------------
+
+This screenshot shows a minimal Unified Calls screen.
+
+Observed characteristics:
+
+- Very light gray/lavender background.
+- Status bar.
+- Edit button in a rounded glass capsule at upper-left.
+- Centered Calls title in the navigation header.
+- Circular filter button near upper-right.
+- Circular settings button at upper-right.
+- Large Calls heading below the navigation header.
+- Large empty area.
+- Centered secondary message:
+  No Voicemails or Call Recordings
+- Floating segmented navigation near the bottom.
+- Three tabs:
+  Calls
+  Contacts
+  Keypad
+- Calls selected.
+- Blue phone icon.
+- Small red notification badge showing 49 in the reference.
+- Gray inactive icons.
+- Separate circular Search button on the right.
+- Bottom gesture navigation indicator.
+
+The notification badge must use actual or demonstration state rather than permanently hardcoding 49 as a real unread count.
+
+The empty state must remain minimal.
+
+Do not add unnecessary illustrations to the empty state.
+
+The bottom navigation must float above the background.
+
+It must not become a conventional full-width Material NavigationBar.
+
+------------------------------------------------------------
+REFERENCE 07 — NEW CONTACT BOTTOM SHEET
+------------------------------------------------------------
+
+This screenshot shows the New Contact editor as a bottom sheet.
+
+Observed characteristics:
+
+- Previous Recents screen dimmed behind the sheet.
+- Large light surface.
+- Rounded upper-left and upper-right corners.
+- Sheet begins approximately 15 percent below the top.
+- Small gray drag handle at the top center.
+- Cancel button on the left.
+- New Contact title centered.
+- Done button on the right.
+- Blue action text.
+- Contact photo/avatar area.
+- First name field.
+- Last name field.
+- Company field.
+- Fields use large rounded rectangular outlines.
+- Soft white border.
+- Subtle shadow.
+- Light gray background.
+- Generous spacing.
+- Bottom system gesture indicator.
+
+Implement:
+
+- First name.
+- Last name.
+- Company.
+- Phone number.
+- Email where appropriate.
+- Optional contact photo.
+- Cancel.
+- Done.
+- Keyboard handling.
+- Validation.
+- Contact saving through the appropriate Android contacts flow and permission model.
+
+The three fields visible in the screenshot must retain their visual hierarchy and spacing.
+
+Do not fill the empty area with unnecessary decorative content.
+
+------------------------------------------------------------
+REFERENCE 08 — INCOMING CALL OPTIONS DIALOG
+------------------------------------------------------------
+
+This screenshot shows Phone Settings in Light Mode with a centered modal.
+
+Background:
+
+- Phone Settings.
+- Light theme.
+- Dimmed by a translucent overlay.
+- Grouped rounded settings cards.
+- Green switches.
+- Gray secondary values.
+
+Dialog title:
+
+Incoming Calls (When Unlocked)
+
+Options:
+
+Banner
+Full Screen
+Cancel
+
+Banner is selected in the screenshot.
+
+Selected option:
+
+- Blue checkmark.
+- Black option text.
+- Centered pill-shaped button.
+- Gray translucent fill.
+
+The dialog:
+
+- Large rounded corners.
+- Pale glass surface.
+- Thin white outline.
+- Subtle blur.
+- Centered on the screen.
+- Horizontal margins.
+- Generous internal padding.
+- Consistent vertical spacing.
+
+Implement Banner and Full Screen as application preferences.
+
+For actual incoming call presentation, follow Android's supported call and notification APIs. Do not claim that the app can override every device's system call behavior.
+
+------------------------------------------------------------
+REFERENCE 09 — SCREEN / SILENCE UNKNOWN CALLERS
+------------------------------------------------------------
+
+This screenshot shows another settings dialog.
+
+Title:
+
+Screen / Silence Unknown Callers
+
+Options:
+
+Ask Reason for Calling
+Silence
+Never
+Cancel
+
+Never is selected.
+
+The dialog uses the same visual component system as Reference 08.
+
+The background settings remain visible but dimmed.
+
+Selection updates the Phone Settings value.
+
+If an option requires unsupported system-level functionality, preserve it as a configurable interface preference and clearly identify the limitation.
+
+------------------------------------------------------------
+REFERENCE 10 — ANNOUNCE CALLS
+------------------------------------------------------------
+
+This screenshot shows the Announce Calls dialog.
+
+Title:
+
+Announce Calls
+
+Options:
+
+Always
+Headphones & Car
+Headphones Only
+Never
+Cancel
+
+Never is selected.
+
+The selected item displays a blue checkmark.
+
+The dialog uses the same glass styling, spacing, rounded buttons, and overlay as References 08 and 09.
+
+Implement announcement preferences using supported Android text-to-speech and audio-routing behavior where possible.
+
+Do not claim that every Bluetooth device or vehicle supports the same announcement behavior.
+
+============================================================
+04. OVERALL DESIGN SYSTEM
+============================================================
+
+Create a centralized design system.
+
+Do not define random colors independently in every screen.
+
+Create theme tokens for:
+
+- Background.
+- Elevated surface.
+- Glass surface.
+- Glass border.
+- Glass highlight.
+- Glass shadow.
+- Primary text.
+- Secondary text.
+- Tertiary text.
+- Blue accent.
+- Green accent.
+- Red accent.
+- Purple accent.
+- Separator.
+- Toggle track.
+- Toggle thumb.
+- Selected surface.
+- Unselected surface.
+- Overlay scrim.
+- Navigation surface.
+- Dialog surface.
+
+Implement both Light and Dark variants.
+
+LIGHT MODE:
+
+Approximate reference-inspired palette:
+
+Background: #F1F0F6
+Surface: #F7F6FA
+Glass: translucent white
+Primary text: #08080A
+Secondary text: #74747B
+Separator: #E4E2E9
+Accent blue: #087FDC
+Toggle green: #32C95A
+Danger red: #FF453A
+
+DARK MODE:
+
+Background: #000000
+Surface: #0B0B0D
+Glass: translucent dark gray
+Primary text: #FFFFFF
+Secondary text: #8D8D93
+Separator: #29292D
+Accent blue: #1689EB
+Toggle green: #30D158
+Danger red: #FF453A
+
+These values are approximate starting points, not exact measurements from the screenshots.
+
+Tune the implementation visually.
+
+============================================================
+05. CORNER RADIUS SYSTEM
+============================================================
+
+Use consistent rounded shapes.
+
+Suggested values:
+
+Small control:
+12–16 dp
+
+Input field:
+14–18 dp
+
+Grouped settings card:
+18–24 dp
+
+Floating menu:
+28–36 dp
+
+Glass preview:
+32–40 dp
+
+Modal dialog:
+32–44 dp
+
+Bottom sheet:
+28–36 dp top corners
+
+Circular buttons:
+50 percent / CircleShape
+
+Pill buttons:
+Fully rounded ends
+
+Use appropriate adaptive dimensions rather than blindly copying pixel sizes from the screenshots.
+
+The screenshots have a resolution around 720 × 1600 pixels.
+
+Convert visual proportions to dp logically.
+
+============================================================
+06. SPACING SYSTEM
+============================================================
+
+Use a consistent spacing scale.
+
+Suggested:
+
+4 dp
+8 dp
+12 dp
+16 dp
+20 dp
+24 dp
+28 dp
+32 dp
+40 dp
+48 dp
+56 dp
+64 dp
+
+Main settings content should have comfortable horizontal margins.
+
+Reference-inspired estimates:
+
+Main settings group horizontal margin:
+approximately 32 dp.
+
+Internal row horizontal padding:
+approximately 16 dp.
+
+Large section spacing:
+approximately 32–40 dp.
+
+Standard settings row height:
+approximately 54–64 dp.
+
+Dialog horizontal margin:
+approximately 20–24 dp.
+
+Dialog internal padding:
+approximately 20–24 dp.
+
+Adjust based on device density and visual comparison.
+
+============================================================
+07. TYPOGRAPHY
+============================================================
+
+Use a clean, modern sans-serif font.
+
+Prefer Android system fonts or an appropriately licensed font that visually resembles the references.
+
+Do not bundle proprietary fonts without permission.
+
+Typography hierarchy:
+
+Large page title:
+32–38 sp
+
+Navigation title:
+20–24 sp
+
+Settings primary label:
+17–20 sp
+
+Settings secondary value:
+16–19 sp
+
+Section header:
+13–15 sp
+
+Dialog title:
+19–22 sp
+
+Dialog option:
+18–21 sp
+
+Bottom navigation label:
+11–13 sp
+
+Small helper text:
+13–15 sp
+
+Use normal or medium font weights.
+
+Avoid making everything bold.
+
+The screenshots have a clean, relatively light typographic appearance.
+
+============================================================
+08. LIQUID GLASS RENDERING ENGINE
+============================================================
+
+Create a reusable Liquid Glass rendering system.
+
+Do not duplicate glass rendering logic in every screen.
+
+Create a component such as:
+
+LiquidGlassSurface
+
+It should support configurable:
+
+- Corner radius.
+- Tint.
+- Opacity.
+- Blur.
+- Frost.
+- Border opacity.
+- Highlight strength.
+- Shadow strength.
+- Refraction approximation.
+- Saturation.
+- Rim glow.
+- Light mode.
+- Dark mode.
+- Selected state.
+- Pressed state.
+
+Possible implementation strategies:
+
+- Jetpack Compose graphicsLayer.
+- RenderEffect where supported.
+- Custom Canvas drawing.
+- Brush gradients.
+- Layered translucent surfaces.
+- RuntimeShader where supported and appropriate.
+- Captured background layers for genuine backdrop effects where feasible.
+- Graceful fallback on unsupported Android versions.
+
+IMPORTANT:
+
+Modifier.blur() applied to a composable does not automatically create true background blur behind that composable.
+
+Do not claim that ordinary transparency is physically accurate refraction.
+
+Create the best feasible real implementation using public Android APIs.
+
+If advanced backdrop refraction is not available in a particular screen or Android version, use a visually convincing fallback.
+
+Keep the code understandable.
+
+Avoid unnecessary expensive rendering operations.
+
+============================================================
+09. GLASS MATERIAL LAYERS
+============================================================
+
+The glass surface can use several layers:
+
+LAYER 1:
+Underlying background.
+
+LAYER 2:
+Backdrop blur where genuinely available.
+
+LAYER 3:
+Tinted translucent fill.
+
+LAYER 4:
+Subtle saturation or contrast adjustment.
+
+LAYER 5:
+Fine border.
+
+LAYER 6:
+Upper-edge highlight.
+
+LAYER 7:
+Lower-edge shading.
+
+LAYER 8:
+Soft ambient shadow.
+
+LAYER 9:
+Optional colored rim glow.
+
+LAYER 10:
+Content layer containing text and icons.
+
+The layers must work together.
+
+Avoid a plastic-looking result.
+
+Avoid excessive white opacity.
+
+Avoid making all glass elements completely opaque.
+
+Avoid making text difficult to read.
+
+Avoid using a giant glow around every component.
+
+The visual effect should be subtle and premium.
+
+============================================================
+10. GLASS LAB SETTINGS MODEL
+============================================================
+
+Create a data model similar to:
+
+data class GlassOptics(
+    val preset: GlassPreset,
+    val frost: Float,
+    val blurSigma: Float,
+    val refractionDepth: Float,
+    val dispersion: Float,
+    val saturation: Float,
+    val refractiveIndex: Float,
+    val lensLight: Float,
+    val dynamicTint: Boolean,
+    val renderQuality: RenderQuality,
+    val rimGlow: RimGlow
+)
+
+Enums:
+
+GlassPreset:
+BALANCED
+CRYSTAL
+FROSTED
+CLASSIC
+BOLD
+CUSTOM
+
+RenderQuality:
+MINIMAL
+STANDARD
+PREMIUM
+
+RimGlow:
+OFF
+SUBTLE
+VIVID
+
+Suggested preset starting values:
+
+Balanced Glass:
+Frost 14
+Blur Sigma 14
+Refractive Index 1.24
+Lens Light 0.35
+Dynamic Tint enabled
+Render Quality Minimal
+Rim Glow Subtle
+
+Crystal:
+Lower frost
+Lower blur
+Higher clarity
+More visible dispersion
+Brighter edge highlights
+
+Frosted:
+Higher frost
+Higher blur
+Reduced transparency
+Maximum readability
+
+Classic:
+Light frost
+Crisp border
+Minimal tint
+Balanced transparency
+
+Bold:
+Higher saturation
+Stronger tint
+Wider visible lens effect
+More pronounced edge glow
+
+Treat these as editable visual presets.
+
+The exact values for the presets not shown in the reference can be designed conservatively and documented.
+
+============================================================
+11. GLASS LAB SLIDERS
+============================================================
+
+Implement custom iOS-inspired sliders.
+
+Do not simply use the default Material slider appearance.
+
+Visual requirements:
+
+- Thin rounded track.
+- Colored active portion.
+- Neutral inactive portion.
+- Large white pill-shaped thumb.
+- Soft shadow beneath thumb.
+- Smooth dragging.
+- Value displayed on the right.
+- Label and icon on the left.
+- Proper touch target.
+- Smooth state updates.
+
+Suggested ranges:
+
+Frost:
+0 to 30
+
+Blur Sigma:
+0 to 30
+
+Refraction Depth:
+0 to 2
+
+Dispersion:
+0 to 1
+
+Saturation:
+0 to 2
+
+Refractive Index:
+1.0 to 1.8
+
+Lens Light:
+0 to 1
+
+These ranges are design assumptions for the application controls, not measured from the screenshots.
+
+The sliders should affect the preview immediately.
+
+Use state hoisting.
+
+Avoid recomposing unrelated parts unnecessarily.
+
+============================================================
+12. GLASS LAB PREVIEW
+============================================================
+
+Create a beautiful live preview at the top of Glass Lab.
+
+Background gradient:
+
+- Deep cyan-blue near the upper-left.
+- Rich blue near the center.
+- Indigo.
+- Purple/magenta toward the right and lower-right.
+
+Use smooth gradients.
+
+Suggested starting colors:
+
+#0C466D
+#123B91
+#2836A0
+#54259D
+#76259A
+
+The preview should include:
+
+- Large rounded rectangular background.
+- Balanced Glass capsule.
+- Decorative sparkle.
+- Segmented navigation preview.
+- Calls.
+- Contacts.
+- Keypad.
+- Selected Calls capsule.
+- Translucent outer outline.
+
+The preview should update when:
+
+- Preset changes.
+- Frost changes.
+- Blur changes.
+- Tint changes.
+- Lens Light changes.
+- Rim Glow changes.
+- Render Quality changes.
+
+The preview should not be a static screenshot.
+
+============================================================
+13. GLASS LAB JSON FEATURES
+============================================================
+
+Implement:
+
+Copy Optics JSON
+
+This serializes current glass settings and copies them to the Android clipboard.
+
+Example JSON:
+
+{
+  "preset": "BALANCED",
+  "frost": 14.0,
+  "blurSigma": 14.0,
+  "refractiveIndex": 1.24,
+  "lensLight": 0.35,
+  "dynamicTint": true,
+  "renderQuality": "MINIMAL",
+  "rimGlow": "SUBTLE"
+}
+
+Import JSON from Clipboard
+
+Requirements:
+
+- Read clipboard only after explicit user interaction.
+- Validate JSON.
+- Validate ranges.
+- Handle missing fields safely.
+- Handle invalid values.
+- Show success feedback.
+- Show error feedback.
+- Do not crash.
+- Do not silently apply malformed settings.
+
+Reset to Balanced Glass:
+
+- Restore default Balanced Glass settings.
+- Update preview.
+- Update all controls.
+- Persist reset state.
+- Provide confirmation if appropriate.
+
+============================================================
+14. CLASSIC AND UNIFIED LAYOUT SYSTEM
+============================================================
+
+Implement two genuine application layouts.
+
+CLASSIC MODE:
+
+Bottom navigation contains:
+
+- Favorites.
+- Recents.
+- Contacts.
+- Keypad.
+- Voicemail.
+
+Search appears as a separate circular floating button.
+
+The call history screen title can be Recents.
+
+The floating navigation should resemble Reference 03.
+
+Selected tab should have a visible capsule or highlighted surface.
+
+UNIFIED MODE:
+
+Bottom navigation contains:
+
+- Calls.
+- Contacts.
+- Keypad.
+
+Search appears separately on the right.
+
+The Calls screen can combine call-related content and appropriate filters.
+
+The navigation should resemble Reference 06.
+
+Switching layout mode must:
+
+- Preserve contacts.
+- Preserve call history.
+- Preserve settings.
+- Preserve current theme.
+- Update navigation.
+- Update available screens.
+- Update layout illustrations.
+- Persist after app restart.
+
+Do not create two independent applications.
+
+Use a shared data layer and shared component library.
+
+============================================================
+15. LAYOUT SELECTOR ILLUSTRATIONS
+============================================================
+
+Recreate the miniature Classic and Unified illustrations using Compose Canvas or vector drawing.
+
+Do not use random downloaded phone images.
+
+Classic illustration:
+
+- Rounded phone outline.
+- Small top speaker line.
+- Several horizontal content lines.
+- Blue outline when selected.
+- Blue tinted interior.
+- Blue miniature lines.
+
+Unified illustration:
+
+- Rounded phone outline.
+- Small speaker line.
+- Three miniature blocks near the top.
+- Horizontal lines near the bottom.
+- Gray outline when inactive.
+
+Selection indicator:
+
+- Blue filled circle with checkmark for selected option.
+- Gray outlined circle for unselected option.
+
+Animate the selection smoothly.
+
+============================================================
+16. FLOATING BOTTOM NAVIGATION
+============================================================
+
+The bottom navigation is a major visual feature.
+
+Requirements:
+
+- Floating appearance.
+- Rounded capsule.
+- Translucent background.
+- Subtle border.
+- Soft shadow.
+- Selected capsule.
+- Blue selected icon.
+- Gray inactive icons.
+- Small labels.
+- Proper spacing.
+- Separate Search circle.
+- Correct safe-area handling.
+- No overlap with Android gesture navigation.
+- Smooth selection animation.
+
+Classic mode contains five tabs.
+
+Unified mode contains three tabs.
+
+Use appropriate adaptive widths.
+
+The navigation should not cover the last item in scrollable lists.
+
+Add bottom content padding to scrollable screens.
+
+The Search button should open a real search screen or search overlay.
+
+============================================================
+17. CALLS AND RECENTS SCREEN
+============================================================
+
+Implement a complete call history interface.
+
+Potential data:
+
+- Contact name.
+- Phone number.
+- Initials.
+- Avatar color.
+- Call direction.
+- Missed call.
+- Incoming call.
+- Outgoing call.
+- Call timestamp.
+- Duration where available.
+- SIM information where available.
+
+UI elements:
+
+- Large screen title.
+- Edit button.
+- Filter button.
+- Settings button.
+- Call history list.
+- Circular avatar.
+- Name.
+- Secondary call information.
+- Date or time.
+- Blue circular call action.
+- Thin separators.
+
+Reference 03 shows a populated call history.
+
+Reference 06 shows an empty unified state.
+
+Support both populated and empty states.
+
+Use real call-log data only after appropriate runtime permission.
+
+Before permission is granted, show a clear explanation and a suitable empty or demonstration state.
+
+Do not invent real contacts or real call history.
+
+Demonstration entries, if provided, must be explicitly identified as sample data.
+
+============================================================
+18. CALL HISTORY FILTERS
+============================================================
+
+Implement the floating filter menu from Reference 03.
+
+Filter options:
+
+- Calls.
+- Missed.
+- Voicemail.
+- Unknown Callers.
+- Spam.
+- Manage Filtering.
+
+Each option should update the visible data or navigate to the relevant screen.
+
+Calls:
+Show the appropriate call list.
+
+Missed:
+Show missed calls.
+
+Voicemail:
+Open voicemail-related content or supported system functionality.
+
+Unknown Callers:
+Show calls not matched to contacts where data is available.
+
+Spam:
+Show only supported or locally classified demonstration data.
+
+Manage Filtering:
+Open filtering preferences.
+
+Do not claim that the app has carrier-level spam detection without a real implementation.
+
+Show selected filter using blue text and a checkmark.
+
+============================================================
+19. CONTACTS SCREEN
+============================================================
+
+Create a complete Contacts screen consistent with the same design language.
+
+Include:
+
+- Large Contacts title.
+- Search.
+- Add contact button.
+- Alphabetical contact list.
+- Contact avatars.
+- Contact initials.
+- Contact details.
+- Call action.
+- Edit action.
+- Empty state.
+- Permission explanation.
+
+Use Android Contacts Provider where appropriate.
+
+Request only necessary permissions.
+
+Handle:
+
+- Permission granted.
+- Permission denied.
+- Permission permanently denied.
+- Empty contacts.
+- Loading.
+- Error.
+
+Do not repeatedly request permission after denial.
+
+Provide a way to open system settings if needed.
+
+The New Contact sheet must match Reference 07.
+
+============================================================
+20. NEW CONTACT EDITOR
+============================================================
+
+Create a bottom sheet with:
+
+Top drag handle.
+
+Header row:
+
+Cancel
+New Contact
+Done
+
+Fields:
+
+- First name.
+- Last name.
+- Company.
+- Phone.
+- Email.
+- Optional notes.
+- Optional photo.
+
+The first three fields must closely resemble Reference 07.
+
+Visual details:
+
+- Light gray/lavender background in Light Mode.
+- Rounded outlined input fields.
+- White fine border.
+- Soft shadow.
+- Gray placeholder text.
+- Large vertical spacing.
+- Blue header actions.
+- Dimmed background.
+- Rounded top corners.
+
+The sheet should:
+
+- Open smoothly.
+- Close smoothly.
+- Respond to Back.
+- Handle keyboard insets.
+- Avoid hiding active fields.
+- Validate input.
+- Save through supported contacts functionality.
+- Return to the previous screen after saving.
+- Preserve unsaved input when appropriate.
+
+Do not show unnecessary data fields above the visible reference fields.
+
+============================================================
+21. KEYPAD SCREEN
+============================================================
+
+Create a premium keypad consistent with the references.
+
+Include:
+
+- Number display.
+- Digits 0–9.
+- Star.
+- Hash.
+- Associated letter groups.
+- Delete button.
+- Green call button.
+- Add contact action.
+- Paste number support.
+- Clear behavior.
+- Long-press behavior where appropriate.
+
+The keypad should use:
+
+- Large circular or softly rounded keys.
+- Consistent spacing.
+- Centered typography.
+- Smooth press feedback.
+- Light and Dark themes.
+- Glass effects where appropriate.
+
+Use Android-supported dialing behavior.
+
+The call action should use the appropriate telecom flow and role/permission requirements.
+
+Do not initiate a real call automatically without explicit user interaction.
+
+============================================================
+22. FAVORITES SCREEN
+============================================================
+
+In Classic mode, implement Favorites.
+
+Features:
+
+- Add favorite.
+- Remove favorite.
+- Favorite contact list.
+- Contact details.
+- Quick call action.
+- Reordering if implemented.
+- Empty state.
+- Search.
+
+Persist favorites locally using a stable contact identifier where possible.
+
+Handle deleted contacts safely.
+
+Do not crash if a contact no longer exists.
+
+============================================================
+23. SEARCH SCREEN
+============================================================
+
+Create a real search experience.
+
+Search across supported data:
+
+- Contacts.
+- Phone numbers.
+- Call history.
+
+Features:
+
+- Search input.
+- Clear button.
+- Back button.
+- Keyboard.
+- Empty result state.
+- Recent search state if implemented.
+- Case-insensitive matching.
+- Number normalization where appropriate.
+- Fast filtering.
+
+The Search button in the bottom navigation must open this screen.
+
+Use the same glass design system.
+
+============================================================
+24. PHONE SETTINGS SCREEN
+============================================================
+
+Implement Phone Settings as a vertically scrollable screen.
+
+Reproduce Reference 02 in Dark Mode.
+
+Reproduce the Light Mode settings appearance visible behind dialogs in References 08–10.
+
+Top navigation:
+
+- Back arrow.
+- Centered Phone Settings title.
+
+Groups:
+
+DEFAULT DIALER
+
+- Default Phone App.
+- Appearance.
+
+INTERFACE
+
+- Layout Mode.
+- Incoming Calls.
+
+CALLS & SCREENING
+
+- Announce Calls.
+- Screen Unknown Callers.
+
+CALL FILTERING
+
+- Unknown Callers.
+- Spam.
+
+BLOCKING & REPLIES
+
+- Call Blocking & Identification.
+- Respond with Text.
+
+Additional options visibly supported by the screenshots may include:
+
+- Tap Recents to Call.
+- Hold Assist Detection.
+- Live Voicemail.
+- Share Name and Photo.
+
+Only enable actual behavior when supported.
+
+For unsupported or unimplemented features, clearly distinguish preference configuration from real operating-system integration.
+
+Do not fabricate functionality.
+
+============================================================
+25. APPEARANCE SETTINGS
+============================================================
+
+Implement:
+
+- Light.
+- Dark.
+- Follow System.
+
+Dark should support true AMOLED black.
+
+Changing appearance should immediately update:
+
+- Main screens.
+- Settings.
+- Dialogs.
+- Bottom navigation.
+- Glass Lab.
+- Contact editor.
+- Call screen where appropriate.
+- Icons.
+- Text.
+- System bars.
+
+Persist the selected appearance using DataStore.
+
+The Glass Lab Dynamic Tint option should adapt the glass rendering to the current theme.
+
+Do not restart the application unnecessarily.
+
+============================================================
+26. IOS-STYLE TOGGLES
+============================================================
+
+Create a reusable custom switch.
+
+Reference-inspired characteristics:
+
+OFF:
+
+- Gray track.
+- White thumb.
+- Thumb positioned left.
+
+ON:
+
+- Green track.
+- White thumb.
+- Thumb positioned right.
+
+Requirements:
+
+- Smooth thumb movement.
+- Smooth track color transition.
+- Proper accessibility semantics.
+- Large touch target.
+- Disabled state.
+- Immediate visual feedback.
+- Persistent settings.
+
+Avoid a default Material switch if it looks noticeably different from the screenshots.
+
+============================================================
+27. SETTINGS ROW COMPONENT
+============================================================
+
+Create reusable grouped settings rows.
+
+Support:
+
+- Primary title.
+- Optional subtitle.
+- Optional value.
+- Optional leading icon.
+- Optional chevron.
+- Optional switch.
+- Optional destructive color.
+- Optional click action.
+- First row shape.
+- Middle row shape.
+- Last row shape.
+- Single row shape.
+- Separator.
+
+Do not repeat large amounts of UI code for every setting.
+
+Use a clean data-driven structure where it improves readability.
+
+Maintain visual consistency.
+
+============================================================
+28. GLASS DIALOG COMPONENT
+============================================================
+
+Create one reusable component for References 08, 09, and 10.
+
+Suggested name:
+
+GlassActionDialog
+
+Parameters:
+
+- Title.
+- List of actions.
+- Selected action.
+- Cancel action.
+- Theme.
+- Glass optics.
+- Optional icons.
+- Dismiss callback.
+
+Visual behavior:
+
+- Centered modal.
+- Large rounded corners.
+- Fine light outline.
+- Translucent pale surface.
+- Dimmed background.
+- Large pill buttons.
+- Blue selection checkmark.
+- Consistent spacing.
+- Smooth fade and scale animation.
+
+The title should be left-aligned within the dialog as shown.
+
+The action text should be centered.
+
+The selected checkmark should appear near the text without shifting the entire layout excessively.
+
+The Cancel action should be last.
+
+Handle Back and outside dismissal.
+
+============================================================
+29. INCOMING CALLS DIALOG
+============================================================
+
+Title:
+
+Incoming Calls (When Unlocked)
+
+Actions:
+
+Banner
+Full Screen
+Cancel
+
+Default reference state:
+
+Banner selected.
+
+Persist selection.
+
+Update the settings row immediately.
+
+The dialog should visually match Reference 08.
+
+Do not use a standard rectangular AlertDialog appearance.
+
+============================================================
+30. UNKNOWN CALLER SCREENING DIALOG
+============================================================
+
+Title:
+
+Screen / Silence Unknown Callers
+
+Actions:
+
+Ask Reason for Calling
+Silence
+Never
+Cancel
+
+Default reference state:
+
+Never selected.
+
+Persist selection.
+
+Update the settings row immediately.
+
+The dialog should visually match Reference 09.
+
+Distinguish local application preferences from system-level call screening capabilities.
+
+============================================================
+31. ANNOUNCE CALLS DIALOG
+============================================================
+
+Title:
+
+Announce Calls
+
+Actions:
+
+Always
+Headphones & Car
+Headphones Only
+Never
+Cancel
+
+Default reference state:
+
+Never selected.
+
+Persist selection.
+
+Update the settings row immediately.
+
+Use supported Android TextToSpeech behavior where appropriate.
+
+Handle:
+
+- Text-to-speech unavailable.
+- Audio route unavailable.
+- Permission or role requirements.
+- User disabling the feature.
+- App lifecycle.
+
+The dialog should visually match Reference 10.
+
+============================================================
+32. CALL BLOCKING AND IDENTIFICATION
+============================================================
+
+Create a settings screen for supported call blocking functionality.
+
+Possible interface:
+
+- Blocked numbers.
+- Add number.
+- Remove number.
+- Search blocked list.
+- Empty state.
+- Local blocking preferences.
+- Supported call-screening integration.
+
+Use Android's public call-screening APIs and role requirements where applicable.
+
+Do not promise carrier-level blocking.
+
+Do not claim that blocking is active if the required role is not granted.
+
+Show accurate status.
+
+============================================================
+33. RESPOND WITH TEXT
+============================================================
+
+Create a screen allowing users to customize quick response messages.
+
+Examples:
+
+Can't talk right now.
+
+I'll call you later.
+
+I'm busy at the moment.
+
+Features:
+
+- Edit message.
+- Save.
+- Reset.
+- Maximum reasonable length.
+- Validation.
+- Persistent storage.
+
+Use the same grouped settings design.
+
+Actual call-response behavior must follow Android-supported telecom flows.
+
+============================================================
+34. ACTIVE CALL SCREEN
+============================================================
+
+Create a call screen inspired by Reference 04.
+
+Visual background:
+
+- Deep navy at the top.
+- Blue-gray in the middle.
+- Teal/cyan near the bottom.
+- Smooth vertical gradient.
+- Subtle ambient glow.
+
+Top area:
+
+- Status bar.
+- Record capsule.
+- Call state.
+- Contact name or number.
+- Call duration when connected.
+
+Center area:
+
+- Caller information.
+- Call options overlay when opened.
+
+Bottom area:
+
+- More.
+- End.
+- Keypad.
+
+Buttons:
+
+More:
+Translucent blue-gray circular button.
+Three-dot icon.
+Label underneath.
+
+End:
+Bright red circular button.
+White handset icon.
+Subtle red shadow.
+Label underneath.
+
+Keypad:
+Translucent circular button.
+Nine-dot keypad icon.
+Label underneath.
+
+Do not replace these three buttons with unrelated controls.
+
+If additional call controls are needed, place them in appropriate screens without destroying the reference layout.
+
+============================================================
+35. CALL OPTIONS MENU
+============================================================
+
+Implement the exact visible menu order:
+
+Hold Call
+Call Details
+Call Recording
+Live Translation
+Hold Assist
+Screen Sharing
+Cancel
+
+Visual design:
+
+- Large pale glass panel.
+- Large rounded corners.
+- Thin border.
+- Soft shadow.
+- Left-aligned title.
+- Stacked pill buttons.
+- Centered text and icon.
+- Gray translucent buttons.
+- Consistent gaps.
+- Black text.
+- Dimmed background where appropriate.
+
+Behavior:
+
+Hold Call:
+Use supported telecom behavior when available.
+
+Call Details:
+Open contact or call information.
+
+Call Recording:
+Only expose real recording functionality if supported, permitted, and transparently disclosed. Otherwise show an unavailable or demonstration state.
+
+Live Translation:
+Show a demonstration or supported integration only.
+
+Hold Assist:
+Show a configurable or demonstration state if no actual implementation exists.
+
+Screen Sharing:
+Use Android's explicit screen-sharing consent flow if implemented. Otherwise show unavailable status.
+
+Cancel:
+Close the menu.
+
+Do not falsely simulate success for unavailable platform features.
+
+============================================================
+36. DEFAULT DIALER ROLE
+============================================================
+
+The application should support the Android default dialer role when implemented as a genuine dialer.
+
+Use RoleManager on supported Android versions.
+
+The Default Phone App row should display:
+
+Active when the app actually holds the required role.
+
+Set Up or Inactive when it does not.
+
+Do not hardcode Active.
+
+Provide a clear user-initiated action to request the role.
+
+Use the official system role request flow.
+
+Do not attempt to bypass Android permissions or default-app restrictions.
+
+============================================================
+37. ANDROID TELECOM INTEGRATION
+============================================================
+
+Use public Android APIs.
+
+Possible relevant components:
+
+- RoleManager.
+- TelecomManager.
+- InCallService.
+- CallScreeningService.
+- ContactsContract.
+- CallLog.
+- NotificationManager.
+- DataStore.
+- Lifecycle-aware state management.
+
+Use only APIs necessary for the implemented functionality.
+
+Handle version differences.
+
+Handle manufacturer differences.
+
+Handle unsupported features.
+
+Handle role denial.
+
+Handle permission denial.
+
+Handle revoked permissions.
+
+Handle application process recreation.
+
+Do not bypass platform security.
+
+Do not automatically grant permissions.
+
+Do not claim that an ordinary Android application can reproduce every iOS system behavior.
+
+============================================================
+38. PRIVACY AND PERMISSIONS
+============================================================
+
+Privacy is important.
+
+Request only necessary permissions.
+
+Potential permissions may include:
+
+- READ_CONTACTS.
+- WRITE_CONTACTS where required.
+- READ_CALL_LOG where appropriate.
+- CALL_PHONE where genuinely required.
+- ANSWER_PHONE_CALLS where appropriate.
+- POST_NOTIFICATIONS where required.
+- RECORD_AUDIO only if a real audio feature is implemented and explicitly activated.
+
+Do not request all permissions on the first launch.
+
+Explain why each permission is needed before requesting it when appropriate.
+
+Do not upload contacts.
+
+Do not upload call logs.
+
+Do not collect phone numbers for analytics.
+
+Do not include hidden tracking.
+
+Do not add advertising SDKs.
+
+Do not store sensitive call information unnecessarily.
+
+Do not enable recording without explicit user awareness and appropriate legal compliance.
+
+Prefer local processing and local storage.
+
+============================================================
+39. DATA PERSISTENCE
+============================================================
+
+Use DataStore for preferences.
+
+Persist:
+
+- Theme.
+- Layout mode.
+- Glass preset.
+- Glass optics.
+- Dynamic tint.
+- Render quality.
+- Rim glow.
+- Incoming call preference.
+- Announce calls preference.
+- Unknown caller preference.
+- Spam preference.
+- Unknown caller toggle.
+- Other implemented settings.
+
+Use Room only if structured local data is genuinely needed.
+
+Do not store unnecessary sensitive information.
+
+Use repositories to separate data access from UI.
+
+============================================================
+40. RECOMMENDED PROJECT ARCHITECTURE
+============================================================
+
+Create a clean, maintainable structure.
+
+Example:
+
+app/
+  src/main/
+    AndroidManifest.xml
+    java/com/zyrokrev/glassphone/
+
+      MainActivity.kt
+
+      navigation/
+        AppNavigation.kt
+        Screen.kt
+
+      core/
+        design/
+          GlassTheme.kt
+          GlassColors.kt
+          GlassTypography.kt
+          GlassDimensions.kt
+
+        glass/
+          GlassOptics.kt
+          GlassRenderer.kt
+          GlassDefaults.kt
+
+        ui/
+          LiquidGlassSurface.kt
+          GlassButton.kt
+          GlassIconButton.kt
+          GlassSlider.kt
+          GlassSwitch.kt
+          GlassActionDialog.kt
+          GlassSettingsGroup.kt
+          GlassSettingsRow.kt
+          GlassBottomNavigation.kt
+
+      data/
+        preferences/
+          PreferencesRepository.kt
+        contacts/
+          ContactsRepository.kt
+        calls/
+          CallLogRepository.kt
+
+      feature/
+        calls/
+        contacts/
+        keypad/
+        favorites/
+        voicemail/
+        search/
+        settings/
+        glasslab/
+        incall/
+
+      telecom/
+        GlassInCallService.kt
+        GlassCallScreeningService.kt
+
+    res/
+      drawable/
+      values/
+
+This is a suggested structure.
+
+Adapt it if a better architecture is justified.
+
+Do not create dozens of unnecessary empty files.
+
+============================================================
+41. STATE MANAGEMENT
+============================================================
+
+Use:
+
+- ViewModel.
+- StateFlow.
+- Immutable UI state.
+- State hoisting.
+- Lifecycle-aware collection.
+- Explicit user actions.
+
+Create appropriate state models.
+
+Examples:
+
+PhoneSettingsUiState
+
+GlassLabUiState
+
+CallsUiState
+
+ContactsUiState
+
+KeypadUiState
+
+InCallUiState
+
+Avoid placing all application state in MainActivity.
+
+Avoid giant composables containing the entire application.
+
+Avoid mutable global variables.
+
+Avoid unnecessary recomposition.
+
+============================================================
+42. NAVIGATION
+============================================================
+
+Implement navigation between:
+
+- Calls.
+- Recents.
+- Favorites.
+- Contacts.
+- Keypad.
+- Voicemail.
+- Search.
+- Phone Settings.
+- Glass Lab.
+- Contact details.
+- New Contact.
+- Blocking settings.
+- Quick responses.
+- Active call interface.
+
+Navigation should:
+
+- Preserve back-stack behavior.
+- Handle Back correctly.
+- Preserve selected tab.
+- Handle deep links if implemented.
+- Avoid duplicate destinations.
+- Handle process recreation.
+- Preserve scroll state where reasonable.
+
+The Settings button must open Phone Settings.
+
+Glass Lab must be accessible from settings through a clearly designed row.
+
+The exact entry point is not visible in the supplied screenshots, so use a conservative settings entry and identify it as an implementation assumption.
+
+============================================================
+43. ANIMATION SYSTEM
+============================================================
+
+Animations should be smooth, refined, and subtle.
+
+Use:
+
+- animateFloatAsState.
+- animateColorAsState.
+- AnimatedContent.
+- Crossfade.
+- animateDpAsState.
+- Spring animations.
+- Tween animations.
+
+Suggested durations:
+
+Small button feedback:
+120–180 ms
+
+Toggle:
+180–250 ms
+
+Tab selection:
+200–280 ms
+
+Dialog:
+220–320 ms
+
+Bottom sheet:
+250–350 ms
+
+Theme transition:
+250–400 ms
+
+Do not overanimate the interface.
+
+Do not use bouncing effects everywhere.
+
+Do not create slow transitions that make the app frustrating.
+
+Respect Android animator scale and reduced-motion behavior where feasible.
+
+============================================================
+44. ICON SYSTEM
+============================================================
+
+Use a consistent icon family.
+
+Icons should be:
+
+- Clean.
+- Minimal.
+- Rounded where appropriate.
+- Visually balanced.
+- Consistent stroke thickness.
+- Correctly aligned.
+- Not oversized.
+
+Required icon concepts:
+
+- Back arrow.
+- Settings gear.
+- Filter.
+- Search.
+- Phone.
+- Contacts.
+- Keypad.
+- Voicemail.
+- Favorites star.
+- Checkmark.
+- Chevron.
+- Reset.
+- Copy.
+- Import.
+- Cloud/frost.
+- Sparkles.
+- Refractive effect.
+- Sun/light.
+- Hold.
+- Information.
+- Recording.
+- Translation.
+- Screen sharing.
+- More.
+- End call.
+
+Use vector drawables or Compose vector icons.
+
+Do not use emoji as primary UI icons.
+
+Do not use copyrighted screenshot icons as embedded raster assets.
+
+Recreate the visible visual language with suitable vector graphics.
+
+============================================================
+45. STATUS BAR AND SYSTEM NAVIGATION
+============================================================
+
+The screenshots show a visible status bar and bottom gesture indicator.
+
+Implement edge-to-edge rendering correctly.
+
+Use WindowInsets.
+
+Set status-bar icon brightness based on the theme and screen.
+
+Light screen:
+Dark status icons.
+
+Dark screen:
+Light status icons.
+
+Active call screen:
+Light status icons.
+
+Do not draw a fake permanent status bar with a hardcoded time.
+
+Use the actual Android system status bar.
+
+Do not fake battery percentage or Wi-Fi state.
+
+The bottom gesture area should integrate with the application background.
+
+Avoid drawing an extra fake navigation bar on top of the system navigation bar.
+
+============================================================
+46. SCROLLING BEHAVIOR
+============================================================
+
+Settings and Glass Lab must scroll naturally.
+
+Requirements:
+
+- Smooth scrolling.
+- Correct top and bottom padding.
+- No clipped content.
+- No accidental nested scroll conflicts.
+- Preserve scroll position where appropriate.
+- Floating navigation should not cover content.
+- Dialog background should not scroll while the modal is active unless intentionally designed.
+- Bottom sheets should coordinate with keyboard and scrolling.
+
+Use LazyColumn where appropriate.
+
+Use stable keys.
+
+Do not build a huge Column with excessive recomposition for long dynamic lists.
+
+============================================================
+47. ACCESSIBILITY
+============================================================
+
+Even though visual accuracy is important, preserve usability.
+
+Implement:
+
+- Meaningful content descriptions.
+- Semantic roles.
+- Selected state.
+- Toggle state.
+- Adequate touch targets.
+- Readable contrast.
+- Dynamic text considerations.
+- Screen-reader support.
+- Keyboard support where relevant.
+- Focus handling.
+- Accessible dialog dismissal.
+
+Do not sacrifice all accessibility to match a screenshot.
+
+When scaling text, avoid destructive overlap.
+
+============================================================
+48. PERFORMANCE
+============================================================
+
+The application should feel fluid.
+
+Avoid:
+
+- Heavy blur on every list row.
+- Recreating large bitmaps every frame.
+- Blocking database operations on the main thread.
+- Excessive allocations.
+- Unnecessary recomposition.
+- Huge image assets.
+- Memory leaks.
+- Continuous expensive shader calculations when the UI is idle.
+
+Use adaptive render quality.
+
+Minimal:
+Lower-cost effects.
+
+Standard:
+Balanced effects.
+
+Premium:
+More detailed effects on supported hardware.
+
+The Render Quality selector should affect actual rendering choices.
+
+Profile expensive effects where possible.
+
+============================================================
+49. ERROR HANDLING
+============================================================
+
+Handle errors gracefully.
+
+Examples:
+
+- Contacts permission denied.
+- Call-log permission denied.
+- Default dialer role denied.
+- Clipboard contains invalid JSON.
+- Text-to-speech unavailable.
+- Contact saving fails.
+- Unsupported call action.
+- Empty contact list.
+- Empty call history.
+- Invalid phone number.
+- Deleted contact.
+- Missing call details.
+- Activity recreation.
+- Unsupported Android version.
+
+Use clear messages.
+
+Do not crash.
+
+Do not silently pretend that an operation succeeded.
+
+============================================================
+50. NO FAKE FUNCTIONALITY
+============================================================
+
+This is extremely important.
+
+Separate features into three categories:
+
+CATEGORY A — Fully implemented:
+
+Features that work using the supplied code and supported Android APIs.
+
+CATEGORY B — UI demonstration:
+
+Features with a working interface and local state, but without full system-level functionality.
+
+CATEGORY C — Unsupported or incomplete:
+
+Features that require additional APIs, permissions, device support, or implementation work.
+
+Clearly identify these categories in the final explanation.
+
+Do not call a simulated recording feature a real recording system.
+
+Do not call a local toggle a carrier-level spam filter.
+
+Do not claim that an app has true iOS refraction when it only uses transparency and gradients.
+
+Do not claim that the app is tested on hardware unless it actually was.
+
+============================================================
+51. BUILD CONFIGURATION
+============================================================
+
+Provide a complete Android Studio-compatible project.
+
+Include:
+
+- settings.gradle.kts
+- root build.gradle.kts
+- app/build.gradle.kts
+- gradle.properties where needed
+- AndroidManifest.xml
+- Kotlin source files
+- resources
+- theme configuration
+- dependencies
+- appropriate SDK settings
+
+Use a coherent set of stable Android Gradle Plugin, Kotlin, Compose, and AndroidX versions.
+
+Do not invent dependency versions.
+
+Use compatible versions.
+
+Avoid unnecessary third-party libraries.
+
+If exact current versions cannot be verified, state the chosen versions as a coherent project baseline rather than claiming they are the newest.
+
+============================================================
+52. COMPLETE CODE REQUIREMENT
+============================================================
+
+Do not provide only pseudocode.
+
+Do not provide only a visual description.
+
+Do not provide only one MainActivity.kt file containing everything.
+
+Do not omit imports.
+
+Do not omit package declarations.
+
+Do not omit important dependencies.
+
+Do not omit the manifest.
+
+Do not omit theme definitions.
+
+Do not omit required resources.
+
+Do not write:
+
+// TODO: implement everything later
+
+for core features that can be implemented now.
+
+Do not write:
+
+// Add your own logic here
+
+instead of implementing requested behavior.
+
+Do not use fake file names.
+
+Every provided source file should have its full path and complete content.
+
+If the environment supports project files or a ZIP artifact, create the project files directly.
+
+If a complete project cannot fit in one response, produce it in coherent sequential batches and clearly identify what remains.
+
+Do not silently truncate source code.
+
+============================================================
+53. DEVELOPMENT PHASES
+============================================================
+
+Use the following internal development plan.
+
+PHASE 1:
+Analyze all ten references.
+
+PHASE 2:
+Extract design tokens.
+
+PHASE 3:
+Define navigation and screen relationships.
+
+PHASE 4:
+Create project configuration.
+
+PHASE 5:
+Create Light and Dark themes.
+
+PHASE 6:
+Create reusable glass components.
+
+PHASE 7:
+Create Glass Lab.
+
+PHASE 8:
+Create Phone Settings.
+
+PHASE 9:
+Create Classic and Unified layouts.
+
+PHASE 10:
+Create Calls and Recents.
+
+PHASE 11:
+Create Contacts and New Contact editor.
+
+PHASE 12:
+Create Keypad and Search.
+
+PHASE 13:
+Create dialogs.
+
+PHASE 14:
+Create active call interface.
+
+PHASE 15:
+Add supported Android integration.
+
+PHASE 16:
+Add persistence.
+
+PHASE 17:
+Review visual consistency.
+
+PHASE 18:
+Review compilation risks.
+
+PHASE 19:
+Provide project and build instructions.
+
+You do not need to ask me for confirmation between every phase.
+
+Proceed logically.
+
+============================================================
+54. VISUAL QUALITY CHECKLIST
+============================================================
+
+Before presenting the result, compare it against the attached references.
+
+Check:
+
+[ ] Glass Lab dark appearance.
+[ ] Blue-purple gradient preview.
+[ ] Balanced Glass capsule.
+[ ] Preview segmented navigation.
+[ ] Preset card.
+[ ] Blue checkmark.
+[ ] Frost slider.
+[ ] Blur Sigma slider.
+[ ] Light Glass Lab appearance.
+[ ] Refractive Index slider.
+[ ] Lens Light slider.
+[ ] Dynamic Tint toggle.
+[ ] Render Quality selector.
+[ ] Rim Glow selector.
+[ ] JSON copy action.
+[ ] JSON import action.
+[ ] Reset action.
+[ ] Phone Settings dark appearance.
+[ ] Phone Settings light appearance.
+[ ] Grouped cards.
+[ ] Section spacing.
+[ ] Green toggles.
+[ ] Gray values.
+[ ] Classic layout selector.
+[ ] Unified layout selector.
+[ ] Floating filter menu.
+[ ] Classic bottom navigation.
+[ ] Unified bottom navigation.
+[ ] Separate Search button.
+[ ] Empty Calls state.
+[ ] New Contact sheet.
+[ ] Contact input fields.
+[ ] Incoming Calls dialog.
+[ ] Unknown Callers dialog.
+[ ] Announce Calls dialog.
+[ ] Active call gradient.
+[ ] Call Options dialog.
+[ ] Red End Call button.
+[ ] More button.
+[ ] Keypad button.
+[ ] Light theme.
+[ ] AMOLED dark theme.
+[ ] Correct system bar integration.
+[ ] Smooth animations.
+[ ] Persistent settings.
+[ ] Correct Android permission handling.
+[ ] No fake system functionality.
+
+Do not skip the visual review.
+
+============================================================
+55. COMMON MISTAKES TO AVOID
+============================================================
+
+Do not make the background pure white in Light Mode if the reference uses a light gray/lavender background.
+
+Do not make every glass panel completely transparent.
+
+Do not use thick borders everywhere.
+
+Do not use strong neon outlines.
+
+Do not make the settings cards bright gray in Dark Mode.
+
+Do not use standard Android rectangular dialogs.
+
+Do not use a normal bottom navigation bar.
+
+Do not place Search inside the navigation capsule if the reference shows it separately.
+
+Do not make the End Call button blue.
+
+Do not make selected checks green.
+
+Do not replace the blue checkmark with a radio button in action dialogs.
+
+Do not use square switches.
+
+Do not make sliders thin Material defaults.
+
+Do not use tiny circular slider thumbs.
+
+Do not fill the empty Calls screen with random illustrations.
+
+Do not add unrelated icons.
+
+Do not use random contact names as real user data.
+
+Do not hardcode the application as already being the default dialer.
+
+Do not use a fake status bar.
+
+Do not draw a fake battery icon.
+
+Do not replace the call screen gradient with a plain black background.
+
+Do not ignore the rounded shape language.
+
+Do not create an interface that looks like a basic beginner tutorial.
+
+============================================================
+56. VISUAL COMPARISON STRATEGY
+============================================================
+
+Think of each screenshot as a target composition.
+
+Compare:
+
+- Overall background.
+- Header placement.
+- Header height.
+- Horizontal margins.
+- Main content width.
+- Vertical rhythm.
+- Card height.
+- Corner radius.
+- Text baseline.
+- Icon placement.
+- Button dimensions.
+- Selected state.
+- Empty space.
+- Bottom navigation.
+- Overlay opacity.
+- Shadow intensity.
+- Glass transparency.
+- Color temperature.
+
+Do not only compare the general theme.
+
+Small details matter.
+
+For example:
+
+The Glass Lab preview has a blue-purple background and a translucent segmented control.
+
+The settings screen has grouped rows separated by thin lines.
+
+The dialogs have wide gray pills rather than ordinary text buttons.
+
+The Unified bottom navigation has three items and a separate search circle.
+
+The Classic layout has more navigation items.
+
+The New Contact editor is a large sheet, not a small centered dialog.
+
+The active call interface has a distinct navy-to-teal visual atmosphere.
+
+These differences must remain visible.
+
+============================================================
+57. INTERACTIVE USER FLOW
+============================================================
+
+The application should support this flow:
+
+1. User opens Glass Phone.
+
+2. User sees the current Classic or Unified home layout.
+
+3. User can open Calls or Recents.
+
+4. User can switch between navigation tabs.
+
+5. User can open the filter menu.
+
+6. User can select Classic or Unified.
+
+7. User can open Phone Settings.
+
+8. User can change Appearance.
+
+9. User can change Incoming Calls presentation.
+
+10. User can configure Announce Calls.
+
+11. User can configure Unknown Callers.
+
+12. User can toggle filtering preferences.
+
+13. User can open Glass Lab.
+
+14. User can select a glass preset.
+
+15. User can adjust optics sliders.
+
+16. User sees the preview update immediately.
+
+17. User can change Render Quality.
+
+18. User can change Rim Glow.
+
+19. User can copy optics JSON.
+
+20. User can import valid optics JSON.
+
+21. User can reset to Balanced Glass.
+
+22. User can return to the main screen.
+
+23. User can open Contacts.
+
+24. User can create a new contact.
+
+25. User can use the keypad.
+
+26. User can search.
+
+27. User can initiate supported call actions.
+
+28. User can view the call interface when applicable.
+
+29. User can open Call Options.
+
+30. User can close dialogs and return without losing unrelated state.
+
+This flow should be coherent.
+
+============================================================
+58. DEFAULT DEMONSTRATION CONFIGURATION
+============================================================
+
+For the initial visual demonstration, use settings inspired by the screenshots:
+
+Theme:
+Light or Dark selectable.
+
+Layout:
+Unified as the initial default.
+
+Incoming Calls:
+Banner.
+
+Announce Calls:
+Never.
+
+Screen Unknown Callers:
+Never.
+
+Unknown Callers toggle:
+Off.
+
+Spam toggle:
+On.
+
+Glass Preset:
+Balanced Glass.
+
+Frost:
+14.
+
+Blur Sigma:
+14.
+
+Refractive Index:
+1.24.
+
+Lens Light:
+0.35.
+
+Dynamic Tint:
+On.
+
+Render Quality:
+Minimal.
+
+Rim Glow:
+Subtle.
+
+These are initial application preferences, not claims about the device's actual system configuration.
+
+============================================================
+59. TESTING CHECKLIST
+============================================================
+
+Provide a practical testing checklist.
+
+Test:
+
+- Fresh installation.
+- Light Mode.
+- Dark Mode.
+- Follow System.
+- Classic layout.
+- Unified layout.
+- Layout persistence.
+- Theme persistence.
+- Glass preset switching.
+- Slider dragging.
+- Glass preview updates.
+- JSON export.
+- JSON import.
+- Invalid JSON.
+- Reset.
+- Filter popup.
+- Popup dismissal.
+- Dialog selection.
+- Dialog dismissal.
+- Contact creation.
+- Empty contacts.
+- Contacts permission denial.
+- Call-log permission denial.
+- Default dialer role denial.
+- Search.
+- Keypad input.
+- Back navigation.
+- Keyboard appearance.
+- Screen rotation if supported.
+- Small screen.
+- Large screen.
+- Process recreation.
+- Unsupported call feature behavior.
+
+Distinguish between tests that have actually been executed and tests that are recommended.
+
+============================================================
+60. OUTPUT FORMAT
+============================================================
+
+Respond in this order:
+
+PART A:
+Brief but accurate analysis of all ten screenshots.
+
+PART B:
+Design system and important assumptions.
+
+PART C:
+Project architecture.
+
+PART D:
+Gradle configuration.
+
+PART E:
+Android manifest.
+
+PART F:
+Core theme and design tokens.
+
+PART G:
+Liquid Glass rendering system.
+
+PART H:
+Reusable UI components.
+
+PART I:
+Glass Lab implementation.
+
+PART J:
+Phone Settings implementation.
+
+PART K:
+Classic and Unified navigation.
+
+PART L:
+Calls, Contacts, Keypad, and Search.
+
+PART M:
+New Contact bottom sheet.
+
+PART N:
+Settings dialogs.
+
+PART O:
+Active call interface.
+
+PART P:
+Android integration.
+
+PART Q:
+Persistence.
+
+PART R:
+Build instructions.
+
+PART S:
+Testing checklist.
+
+PART T:
+Feature implementation status and limitations.
+
+Prioritize actual source code and project completeness over repeating the prompt.
+
+Do not spend the entire response describing the design without creating the project.
+
+============================================================
+61. FINAL IMPLEMENTATION PRIORITY
+============================================================
+
+The highest priorities are:
+
+1. Faithful visual reproduction of all ten references.
+
+2. A coherent Android Studio project.
+
+3. Kotlin and Jetpack Compose implementation.
+
+4. Beautiful Light and Dark themes.
+
+5. Accurate Glass Lab.
+
+6. Accurate Phone Settings.
+
+7. Accurate Classic and Unified layouts.
+
+8. Accurate dialogs.
+
+9. Accurate active call interface.
+
+10. Real interaction and persistence.
+
+11. Honest Android platform limitations.
+
+12. Clean architecture.
+
+13. Smooth performance.
+
+14. No unrelated redesign.
+
+15. No incomplete placeholder-only project.
+
+============================================================
+62. FINAL INSTRUCTION
+============================================================
+
+Study the TEN attached images carefully.
+
+Use them as the visual source of truth.
+
+Build the Glass Phone Android application in Kotlin using Jetpack Compose.
+
+Reproduce the exact visual identity as closely as reasonably possible.
+
+Create the complete project, not merely a conceptual design.
+
+Make the interface polished enough to feel like a premium finished application.
+
+Keep the Light Mode soft and elegant.
+
+Keep the Dark Mode truly AMOLED black.
+
+Make the Glass Lab beautiful and interactive.
+
+Make the Classic and Unified layouts meaningfully different.
+
+Make the floating menus and dialogs resemble the screenshots.
+
+Make the New Contact editor resemble the screenshot.
+
+Make the active call screen resemble the navy-to-teal reference.
+
+Make the settings functional and persistent.
+
+Use supported Android APIs.
+
+Clearly distinguish real functionality from demonstrations.
+
+Do not ask unnecessary questions.
+
+Do not redesign the interface according to your personal preferences.
+
+Do not ignore any of the ten screenshots.
+
+Begin by analyzing all ten references, then create the Android Studio project.

@@ -1,0 +1,313 @@
+<resources>
+    <string name="app_name">Glass Phone</string>
+
+    <!-- Navigation Tabs -->
+    <string name="tab_calls">Calls</string>
+    <string name="tab_recents">Recents</string>
+    <string name="tab_favorites">Favorites</string>
+    <string name="tab_contacts">Contacts</string>
+    <string name="tab_keypad">Keypad</string>
+    <string name="tab_voicemail">Voicemail</string>
+    <string name="action_search">Search</string>
+
+    <!-- Common Actions -->
+    <string name="action_edit">Edit</string>
+    <string name="action_done">Done</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_back">Back</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_filter">Filter</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_add">Add</string>
+    <string name="action_call">Call</string>
+    <string name="action_delete">Delete</string>
+
+    <!-- Calls / Empty States -->
+    <string name="calls_empty_unified">No Voicemails or Call Recordings</string>
+    <string name="calls_empty_recents">No Recent Calls</string>
+    <string name="calls_empty_missed">No Missed Calls</string>
+    <string name="calls_empty_unknown">No Unknown Callers</string>
+    <string name="calls_empty_spam">No Spam Calls Detected</string>
+    <string name="calls_sample_badge">Sample Data</string>
+
+    <!-- Filter Menu -->
+    <string name="layout_classic">Classic</string>
+    <string name="layout_unified">Unified</string>
+    <string name="filter_calls">Calls</string>
+    <string name="filter_missed">Missed</string>
+    <string name="filter_voicemail">Voicemail</string>
+    <string name="filter_unknown_callers">Unknown Callers</string>
+    <string name="filter_spam">Spam</string>
+    <string name="filter_manage">Manage Filtering</string>
+
+    <!-- Phone Settings -->
+    <string name="settings_title">Phone Settings</string>
+    <string name="settings_section_dialer">DEFAULT DIALER</string>
+    <string name="settings_section_interface">INTERFACE</string>
+    <string name="settings_section_screening">CALLS &amp; SCREENING</string>
+    <string name="settings_section_filtering">CALL FILTERING</string>
+    <string name="settings_section_blocking">BLOCKING &amp; REPLIES</string>
+    <string name="settings_section_appearance">LIQUID GLASS</string>
+
+    <string name="settings_default_app">Default Phone App</string>
+    <string name="settings_default_active">Active</string>
+    <string name="settings_default_inactive">Set Up</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_layout_mode">Layout Mode</string>
+    <string name="settings_incoming_calls">Incoming Calls</string>
+    <string name="settings_tap_recents">Tap Recents to Call</string>
+    <string name="settings_hold_assist">Hold Assist Detection</string>
+    <string name="settings_live_voicemail">Live Voicemail</string>
+    <string name="settings_share_name">Share Name and Photo</string>
+    <string name="settings_share_name_subtitle">Contacts Only</string>
+    <string name="settings_announce_calls">Announce Calls</string>
+    <string name="settings_screen_unknown">Screen Unknown Callers</string>
+    <string name="settings_unknown_callers">Unknown Callers</string>
+    <string name="settings_spam">Spam</string>
+    <string name="settings_blocking">Call Blocking &amp; Identification</string>
+    <string name="settings_respond_text">Respond with Text</string>
+    <string name="settings_glass_lab">Glass Lab</string>
+    <string name="settings_glass_lab_subtitle">Customize optics, tint &amp; frost</string>
+
+    <!-- Glass Lab -->
+    <string name="glass_lab_title">Glass Lab</string>
+    <string name="glass_lab_section_preset">PRESET</string>
+    <string name="glass_lab_section_optics">OPTICS</string>
+    <string name="glass_lab_section_color_quality">COLOR &amp; QUALITY</string>
+    <string name="glass_lab_section_share_reset">SHARE &amp; RESET</string>
+    <string name="glass_lab_frost">Frost</string>
+    <string name="glass_lab_blur_sigma">Blur Sigma</string>
+    <string name="glass_lab_refraction_depth">Refraction Depth</string>
+    <string name="glass_lab_dispersion">Dispersion</string>
+    <string name="glass_lab_saturation">Saturation</string>
+    <string name="glass_lab_refractive_index">Refractive Index</string>
+    <string name="glass_lab_lens_light">Lens Light</string>
+    <string name="glass_lab_dynamic_tint">Dynamic Tint</string>
+    <string name="glass_lab_dynamic_tint_sub">Adapts glass tint automatically to light/dark</string>
+    <string name="glass_lab_render_quality">Render Quality</string>
+    <string name="glass_lab_rim_glow">Rim Glow</string>
+    <string name="glass_lab_copy_json">Copy Optics JSON</string>
+    <string name="glass_lab_import_json">Import JSON from Clipboard</string>
+    <string name="glass_lab_reset">Reset to Balanced Glass</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_incoming_calls">Incoming Calls (When Unlocked)</string>
+    <string name="dialog_screen_unknown">Screen / Silence Unknown Callers</string>
+    <string name="dialog_announce_calls">Announce Calls</string>
+    <string name="dialog_call_options">Call Options</string>
+    <string name="dialog_appearance">Appearance</string>
+
+    <!-- Active Call -->
+    <string name="call_status_calling">calling...</string>
+    <string name="call_record">Record</string>
+    <string name="call_more">More</string>
+    <string name="call_end">End</string>
+    <string name="call_keypad">Keypad</string>
+
+    <!-- New Contact -->
+    <string name="new_contact_title">New Contact</string>
+    <string name="field_first_name">First name</string>
+    <string name="field_last_name">Last name</string>
+    <string name="field_company">Company</string>
+    <string name="field_phone">Phone number</string>
+    <string name="field_email">Email</string>
+    <string name="field_notes">Notes</string>
+
+    <!-- Call Blocking & Replies -->
+    <string name="blocking_title">Call Blocking &amp; Identification</string>
+    <string name="blocking_empty">No Blocked Numbers</string>
+    <string name="respond_title">Respond with Text</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">Search contacts, numbers &amp; recents</string>
+    <string name="search_empty">No matching results</string>
+
+    <!-- Call Confirmation Dialog -->
+    <string name="confirm_call_message">Do you want to call this person?</string>
+    <string name="confirm_call_countdown_label">Auto-cancels in %1$ds</string>
+
+    <!-- Call Confirmation Settings -->
+    <string name="confirm_settings_title">Call Confirmation</string>
+    <string name="confirm_settings_section_behavior">BEHAVIOR</string>
+    <string name="confirm_settings_section_display">DISPLAY &amp; FEEDBACK</string>
+    <string name="confirm_settings_section_appearance">POPUP APPEARANCE</string>
+    <string name="confirm_settings_enable">Confirm before calling</string>
+    <string name="confirm_settings_emergency_note">Emergency numbers always call immediately without confirmation.</string>
+    <string name="confirm_settings_enable_countdown">Enable auto-cancel countdown</string>
+    <string name="confirm_settings_countdown_note">When time expires, the call is cancelled automatically. It never places a call.</string>
+    <string name="confirm_settings_countdown_duration">Countdown duration</string>
+    <string name="confirm_settings_show_photo">Show contact picture</string>
+    <string name="confirm_settings_show_number">Show phone number</string>
+    <string name="confirm_settings_vibration">Confirmation vibration</string>
+    <string name="confirm_settings_sound">Confirmation sound</string>
+    <string name="confirm_settings_transparency">Popup transparency</string>
+    <string name="confirm_settings_blur">Popup blur strength</string>
+    <string name="confirm_settings_corner_radius">Popup corner radius</string>
+    <string name="confirm_settings_animation_speed">Popup animation speed</string>
+    <string name="confirm_settings_accent_color">Popup accent color</string>
+    <string name="confirm_settings_reset_appearance">Reset confirmation appearance</string>
+    <string name="confirm_settings_reset_done">Confirmation appearance reset.</string>
+
+    <!-- Real Call States & Controls -->
+    <string name="call_status_connecting">Connecting…</string>
+    <string name="call_status_ringing">Ringing…</string>
+    <string name="call_status_connected">Connected</string>
+    <string name="call_status_on_hold">On hold</string>
+    <string name="call_status_ending">Ending…</string>
+    <string name="call_status_ended">Call ended</string>
+    <string name="call_status_incoming">Incoming call</string>
+    <string name="call_preview_label">Preview</string>
+    <string name="call_unknown_caller">Unknown Caller</string>
+    <string name="call_speaker">Speaker</string>
+    <string name="call_video">Video</string>
+    <string name="call_video_unavailable">Video calling is not supported on this voice call.</string>
+    <string name="call_mute">Mute</string>
+    <string name="call_action_accept">Accept</string>
+    <string name="call_action_decline">Decline</string>
+    <string name="call_slide_to_answer">slide to answer</string>
+
+    <!-- Errors & Status Feedback -->
+    <string name="error_invalid_number">Please enter a valid phone number.</string>
+    <string name="error_no_telephony">This device does not support cellular voice calling.</string>
+    <string name="error_airplane_mode">Turn off Airplane mode to place a call.</string>
+    <string name="error_missing_call_permission">Allow Phone permission to place calls directly.</string>
+    <string name="error_call_failed">Call failed: %1$s</string>
+    <string name="info_opened_system_dialer">Opened the system Phone dialer.</string>
+
+    <!-- Default Dialer Onboarding -->
+    <string name="onboarding_title">Phone Setup</string>
+    <string name="onboarding_subtitle">Choose which permissions Glass Phone can use. Calls work via your system dialer even without the default role.</string>
+    <string name="onboarding_section_roles">ROLE &amp; PERMISSIONS</string>
+    <string name="onboarding_role_title">Default Phone App</string>
+    <string name="onboarding_role_desc">Required to display Glass Phone’s own incoming and in-call screens for real cellular calls.</string>
+    <string name="onboarding_call_perm_title">Phone Calling</string>
+    <string name="onboarding_call_perm_desc">Lets you place confirmed calls directly instead of opening the system dialer.</string>
+    <string name="onboarding_contacts_title">Contacts</string>
+    <string name="onboarding_contacts_desc">Shows caller names and contact photos inside the confirmation dialog and call screens.</string>
+    <string name="onboarding_call_log_title">Call History</string>
+    <string name="onboarding_call_log_desc">Displays recent incoming, outgoing, and missed calls on your device.</string>
+    <string name="onboarding_notifications_title">Call Notifications</string>
+    <string name="onboarding_notifications_desc">Shows incoming call alerts with Accept and Decline actions.</string>
+    <string name="onboarding_mic_title">Microphone</string>
+    <string name="onboarding_mic_desc">Used only when you tap voice input or explicit audio controls.</string>
+    <string name="onboarding_action_set_default">Set Default</string>
+    <string name="onboarding_action_allow">Allow</string>
+    <string name="onboarding_status_active">Active</string>
+    <string name="onboarding_fallback_note">Without the default phone role, Glass Phone still opens your phone’s system dialer pre-filled with the confirmed number so you can always place real calls.</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_calls">Incoming Calls</string>
+    <string name="notification_channel_calls_desc">High-priority alerts for real incoming telephone calls.</string>
+
+    <!-- Additional Localized Call States, Routes, Options & Settings -->
+    <string name="call_status_busy">Busy</string>
+    <string name="call_status_rejected">Call declined</string>
+    <string name="call_status_failed">Call failed</string>
+    <string name="call_status_disconnected">Disconnected</string>
+    <string name="error_no_sim">No active SIM card detected.</string>
+    <string name="call_speaker_on">Speakerphone ON</string>
+    <string name="call_speaker_off">Speakerphone OFF</string>
+    <string name="call_muted">Microphone muted</string>
+    <string name="call_unmuted">Microphone unmuted</string>
+    <string name="call_route_bluetooth">Bluetooth</string>
+    <string name="call_route_headset">Headset</string>
+    <string name="call_route_earpiece">Earpiece</string>
+    <string name="call_option_hold">Hold Call</string>
+    <string name="call_option_resume">Resume Call</string>
+    <string name="call_option_details">Call Details</string>
+    <string name="call_option_recording">Call Recording</string>
+    <string name="call_option_stop_recording">Stop Recording</string>
+    <string name="call_option_live_translation">Live Translation</string>
+    <string name="call_option_hold_assist">Hold Assist</string>
+    <string name="call_option_stop_hold_assist">Stop Hold Assist</string>
+    <string name="call_option_screen_sharing">Screen Sharing</string>
+    <string name="call_option_stop_screen_sharing">Stop Screen Sharing</string>
+    <string name="settings_on">On</string>
+    <string name="settings_off">Off</string>
+    <string name="settings_call_confirmation">Call Confirmation</string>
+    <string name="settings_permissions_setup">Permissions &amp; Role Setup</string>
+
+    <!-- Sound & Audio Settings Entries -->
+    <string name="settings_section_audio">SOUND &amp; AUDIO</string>
+    <string name="settings_sound_haptics">Sound &amp; Haptics</string>
+    <string name="settings_touch_effects">Touch Effects</string>
+    <string name="settings_audio_status">Audio Status &amp; Troubleshooting</string>
+    <string name="settings_yes">Yes</string>
+    <string name="settings_no">No</string>
+
+    <!-- Live Telecom Audio Feedback & Diagnostics -->
+    <string name="audio_switching">Switching audio…</string>
+    <string name="audio_speaker_unavailable">Speakerphone is unavailable on this call.</string>
+    <string name="audio_service_unavailable">Call audio service is not connected right now.</string>
+    <string name="audio_status_title">Audio Status</string>
+    <string name="audio_section_live">LIVE AUDIO STATUS</string>
+    <string name="audio_default_dialer">Default Phone App</string>
+    <string name="audio_service_status">Telecom Service</string>
+    <string name="audio_connected">Connected</string>
+    <string name="audio_idle">Idle</string>
+    <string name="audio_current_route">Current Audio Route</string>
+    <string name="audio_speaker_available">Speaker Available</string>
+    <string name="audio_bluetooth_available">Bluetooth Connected</string>
+    <string name="audio_headset_available">Wired Headset Connected</string>
+    <string name="audio_mute_state">Microphone State</string>
+    <string name="audio_section_tips">TROUBLESHOOTING TIPS</string>
+    <string name="audio_tip_1">Set Glass Phone as your default phone app so Speaker and Mute can control live cellular calls directly.</string>
+    <string name="audio_tip_2">When turning Speaker off while Bluetooth or wired headphones are connected, audio returns to your headset instead of the earpiece.</string>
+    <string name="audio_tip_3">Call recording is disabled to protect call privacy and prevent microphone conflicts during active calls.</string>
+
+    <!-- Sound & Haptics Settings -->
+    <string name="sound_settings_title">Sound &amp; Haptics</string>
+    <string name="sound_section_general">GENERAL</string>
+    <string name="sound_master_toggle">Enable UI Sounds</string>
+    <string name="sound_master_desc">Soft feedback cues separate from voice calls</string>
+    <string name="sound_haptics_toggle">Haptic Feedback</string>
+    <string name="sound_section_theme">SOUND THEME</string>
+    <string name="sound_theme_default">Default</string>
+    <string name="sound_theme_soft_click">Soft Click</string>
+    <string name="sound_theme_glass_tap">Glass Tap</string>
+    <string name="sound_theme_digital">Digital</string>
+    <string name="sound_theme_bubble">Bubble</string>
+    <string name="sound_theme_minimal">Minimal</string>
+    <string name="sound_theme_silent">Silent</string>
+    <string name="sound_preview_button">Preview Sound</string>
+    <string name="sound_section_categories">SOUND CATEGORIES</string>
+    <string name="sound_keypad_toggle">Keypad Sound</string>
+    <string name="sound_buttons_toggle">Button Sound</string>
+    <string name="sound_screen_touch_toggle">Screen Touch Sound</string>
+    <string name="sound_navigation_toggle">Navigation Sound</string>
+    <string name="sound_incall_toggle">In-Call Control Sounds</string>
+    <string name="sound_incall_note">Local keypad tones pause during live calls so Telecom DTMF is never duplicated.</string>
+    <string name="sound_section_volume">VOLUME</string>
+    <string name="sound_volume_master">Sound Volume</string>
+    <string name="sound_volume_keypad">Keypad Volume</string>
+    <string name="sound_volume_incall">In-Call UI Volume</string>
+    <string name="sound_section_custom">CUSTOM SOUNDS</string>
+    <string name="sound_custom_keypad">Custom Keypad Sound</string>
+    <string name="sound_custom_buttons">Custom Button Sound</string>
+    <string name="sound_custom_choose">Choose an audio file</string>
+    <string name="sound_custom_label">Custom Sound</string>
+    <string name="sound_custom_saved">Saved custom sound: %1$s</string>
+    <string name="sound_custom_invalid">Could not open that audio file. Using built-in theme sound.</string>
+    <string name="sound_custom_remove">Remove custom sound</string>
+    <string name="sound_reset_all">Reset Sound Settings</string>
+
+    <!-- Touch Effects Settings -->
+    <string name="touch_settings_title">Touch Effects</string>
+    <string name="touch_preview_label">Tap to preview circular touch</string>
+    <string name="touch_section_style">EFFECT STYLE</string>
+    <string name="touch_enable_toggle">Enable Touch Effects</string>
+    <string name="touch_haptics_toggle">Haptic Feedback</string>
+    <string name="touch_style_circular_ripple">Circular Ripple</string>
+    <string name="touch_style_liquid_glass">Liquid Glass</string>
+    <string name="touch_style_elastic">Elastic Press</string>
+    <string name="touch_style_minimal">Minimal Fade</string>
+    <string name="touch_style_none">No Animation</string>
+    <string name="touch_section_color">RIPPLE COLOR</string>
+    <string name="touch_section_tuning">TUNING</string>
+    <string name="touch_opacity">Ripple Opacity</string>
+    <string name="touch_size">Ripple Size</string>
+    <string name="touch_duration">Animation Duration</string>
+    <string name="touch_press_scale">Press Scale</string>
+    <string name="touch_highlight">Highlight Intensity</string>
+    <string name="touch_reset_all">Reset Touch Effects</string>
+</resources>

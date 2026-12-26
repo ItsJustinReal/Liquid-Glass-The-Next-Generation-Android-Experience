@@ -1,0 +1,6 @@
+{
+  "name": "Glass Phone",
+  "description": "Liquid Glass dialer with Light and AMOLED Dark themes, Classic and Unified layouts, Glass Lab optics customization, advanced call settings, and call screens.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
